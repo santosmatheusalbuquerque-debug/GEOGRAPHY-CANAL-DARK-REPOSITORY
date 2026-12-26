@@ -1,0 +1,515 @@
+{
+  "fala": {
+    "n_palavras": 128,
+    "inicio": 0.096,
+    "fim": 47.859,
+    "duracao_fala_s": 47.763,
+    "ppm": 161,
+    "frases": [
+      {
+        "t0": 0.096,
+        "t1": 2.839,
+        "s": 2.74,
+        "palavras": 11,
+        "ppm": 241,
+        "texto": "Sabia que o Rio Grande do Sul quase virou um país"
+      },
+      {
+        "t0": 3.634,
+        "t1": 7.616,
+        "s": 3.98,
+        "palavras": 12,
+        "ppm": 181,
+        "texto": "Durante quase dez anos existiu uma república que queria deixar o Brasil"
+      },
+      {
+        "t0": 8.414,
+        "t1": 12.731,
+        "s": 4.32,
+        "palavras": 16,
+        "ppm": 222,
+        "texto": "Em mil oitocentos e trinta e cinco os impostos sobre o charque esgotaram o Rio Grande"
+      },
+      {
+        "t0": 13.53,
+        "t1": 16.262,
+        "s": 2.73,
+        "palavras": 6,
+        "ppm": 132,
+        "texto": "Setembro os farroupilhas tomam Porto Alegre"
+      },
+      {
+        "t0": 17.06,
+        "t1": 20.567,
+        "s": 3.51,
+        "palavras": 12,
+        "ppm": 205,
+        "texto": "Em mil oitocentos e trinta e seis no Seival vencem o Império"
+      },
+      {
+        "t0": 20.88,
+        "t1": 24.502,
+        "s": 3.62,
+        "palavras": 9,
+        "ppm": 149,
+        "texto": "e Bento Gonçalves é aclamado presidente da República Rio-Grandense"
+      },
+      {
+        "t0": 25.301,
+        "t1": 31.215,
+        "s": 5.91,
+        "palavras": 18,
+        "ppm": 183,
+        "texto": "Em mil oitocentos e trinta e nove chegam a Santa Catarina a República Juliana que dura quatro meses"
+      },
+      {
+        "t0": 32.014,
+        "t1": 34.051,
+        "s": 2.04,
+        "palavras": 4,
+        "ppm": 118,
+        "texto": "Guerra longa república dividida"
+      },
+      {
+        "t0": 34.85,
+        "t1": 42.025,
+        "s": 7.17,
+        "palavras": 26,
+        "ppm": 217,
+        "texto": "Em mil oitocentos e quarenta e cinco em Ponche Verde a paz anistia e o charque de fora passa a pagar vinte e cinco por cento"
+      },
+      {
+        "t0": 42.824,
+        "t1": 44.641,
+        "s": 1.82,
+        "palavras": 6,
+        "ppm": 198,
+        "texto": "Você teria ficado com a República"
+      },
+      {
+        "t0": 45.44,
+        "t1": 47.859,
+        "s": 2.42,
+        "palavras": 8,
+        "ppm": 198,
+        "texto": "Curte e acompanha o Arquivo quatro zero quatro"
+      }
+    ],
+    "pausas": [
+      {
+        "t": 3.63,
+        "s": 0.79
+      },
+      {
+        "t": 8.41,
+        "s": 0.8
+      },
+      {
+        "t": 13.53,
+        "s": 0.8
+      },
+      {
+        "t": 17.06,
+        "s": 0.8
+      },
+      {
+        "t": 20.88,
+        "s": 0.31
+      },
+      {
+        "t": 25.3,
+        "s": 0.8
+      },
+      {
+        "t": 32.01,
+        "s": 0.8
+      },
+      {
+        "t": 34.85,
+        "s": 0.8
+      },
+      {
+        "t": 42.82,
+        "s": 0.8
+      },
+      {
+        "t": 45.44,
+        "s": 0.8
+      }
+    ],
+    "maior_pausa": 0.799
+  },
+  "legendas": {
+    "n_blocos": 51,
+    "largura_max_px": 928,
+    "blocos_estourando_margem": [
+      {
+        "t0": 23.044,
+        "t1": 24.502,
+        "palavras": [
+          "DA",
+          "REPÚBLICA",
+          "RIO-GRANDENSE"
+        ],
+        "largura_px": 928,
+        "x0": 76,
+        "x1": 1004,
+        "estoura_margem_960": true
+      }
+    ],
+    "duracao_mediana_bloco": 0.71,
+    "duracao_min_bloco": 0.34,
+    "duracao_max_bloco": 1.47,
+    "blocos": [
+      " 0.10- 0.81  SABIA QUE O  (386px)",
+      " 0.82- 1.49  RIO GRANDE DO  (475px)",
+      " 1.50- 2.27  SUL QUASE VIROU  (539px)",
+      " 2.28- 2.84  UM PAÍS  (246px)",
+      " 3.63- 4.64  DURANTE QUASE DEZ  (638px)",
+      " 4.65- 5.07  ANOS  (164px)",
+      " 5.32- 6.41  EXISTIU UMA REPÚBLICA  (720px)",
+      " 6.42- 7.13  QUE QUERIA DEIXAR  (593px)",
+      " 7.14- 7.62  O BRASIL  (269px)",
+      " 8.41- 9.25  EM MIL OITOCENTOS  (616px)",
+      " 9.26- 9.64  E TRINTA E  (330px)",
+      " 9.65-10.04  CINCO  (188px)",
+      "10.32-11.18  OS IMPOSTOS SOBRE  (630px)",
+      "11.19-12.07  O CHARQUE ESGOTARAM  (746px)",
+      "12.08-12.73  O RIO GRANDE  (434px)",
+      "13.53-14.18  SETEMBRO  (316px)",
+      "14.47-15.54  OS FARROUPILHAS TOMAM  (793px)",
+      "15.56-16.26  PORTO ALEGRE  (451px)",
+      "17.06-17.91  EM MIL OITOCENTOS  (616px)",
+      "17.92-18.30  E TRINTA E  (330px)",
+      "18.31-19.38  SEIS NO SEIVAL  (459px)",
+      "19.66-20.57  VENCEM O IMPÉRIO  (577px)",
+      "20.88-21.86  E BENTO GONÇALVES  (642px)",
+      "21.88-23.03  É ACLAMADO PRESIDENTE  (768px)",
+      "23.04-24.50  DA REPÚBLICA RIO-GRANDENSE  (928px)",
+      "25.30-26.13  EM MIL OITOCENTOS  (616px)",
+      "26.15-26.50  E TRINTA E  (330px)",
+      "26.52-26.85  NOVE  (162px)",
+      "27.13-27.85  CHEGAM A SANTA  (540px)",
+      "27.86-28.38  CATARINA  (292px)",
+      "28.62-29.75  A REPÚBLICA JULIANA  (650px)",
+      "29.91-30.74  QUE DURA QUATRO  (580px)",
+      "30.75-31.21  MESES  (195px)",
+      "32.01-33.48  GUERRA LONGA REPÚBLICA  (809px)",
+      "33.49-34.05  DIVIDIDA  (243px)",
+      "34.85-35.69  EM MIL OITOCENTOS  (616px)",
+      "35.71-36.15  E QUARENTA E  (440px)",
+      "36.16-36.54  CINCO  (188px)",
+      "36.79-37.67  EM PONCHE VERDE  (571px)",
+      "37.79-38.30  A PAZ  (178px)",
+      "38.54-39.09  ANISTIA  (223px)",
+      "39.33-39.85  E O CHARQUE  (416px)",
+      "39.86-40.52  DE FORA PASSA  (472px)",
+      "40.53-41.18  A PAGAR VINTE  (456px)",
+      "41.19-41.63  E CINCO POR  (395px)",
+      "41.64-42.02  CENTO  (203px)",
+      "42.82-43.83  VOCÊ TERIA FICADO  (592px)",
+      "43.84-44.64  COM A REPÚBLICA  (548px)",
+      "45.44-46.30  CURTE E ACOMPANHA  (660px)",
+      "46.31-47.15  O ARQUIVO QUATRO  (605px)",
+      "47.16-47.86  ZERO QUATRO  (427px)"
+    ],
+    "vazios_entre_blocos_s": [
+      0.79,
+      0.25,
+      0.8,
+      0.29,
+      0.8,
+      0.29,
+      0.8,
+      0.29,
+      0.31,
+      0.8,
+      0.28,
+      0.24,
+      0.16,
+      0.8,
+      0.8,
+      0.25,
+      0.12,
+      0.24,
+      0.24,
+      0.8,
+      0.8
+    ]
+  },
+  "tamanhos": {
+    "legenda_inter_60_800": {
+      "fonte": "inter",
+      "tam": 60,
+      "peso": 800,
+      "cap_H": 44,
+      "caixa_alta_com_acento": 70,
+      "bbox_acento": [
+        0,
+        2,
+        121,
+        72
+      ]
+    },
+    "titulo_gancho_anton_84": {
+      "fonte": "anton",
+      "tam": 84,
+      "peso": 400,
+      "cap_H": 72,
+      "caixa_alta_com_acento": 119,
+      "bbox_acento": [
+        0,
+        6,
+        122,
+        125
+      ]
+    },
+    "titulo_gancho_pais_anton_120": {
+      "fonte": "anton",
+      "tam": 120,
+      "peso": 400,
+      "cap_H": 103,
+      "caixa_alta_com_acento": 169,
+      "bbox_acento": [
+        0,
+        10,
+        173,
+        179
+      ]
+    },
+    "titulo_bloco_anton_70": {
+      "fonte": "anton",
+      "tam": 70,
+      "peso": 400,
+      "cap_H": 60,
+      "caixa_alta_com_acento": 100,
+      "bbox_acento": [
+        0,
+        5,
+        101,
+        105
+      ]
+    },
+    "texto_apoio_anton_50": {
+      "fonte": "anton",
+      "tam": 50,
+      "peso": 400,
+      "cap_H": 43,
+      "caixa_alta_com_acento": 70,
+      "bbox_acento": [
+        0,
+        4,
+        72,
+        74
+      ]
+    },
+    "carimbo_anton_52_64": [
+      {
+        "fonte": "anton",
+        "tam": 52,
+        "peso": 400,
+        "cap_H": 45,
+        "caixa_alta_com_acento": 74,
+        "bbox_acento": [
+          0,
+          4,
+          75,
+          78
+        ]
+      },
+      {
+        "fonte": "anton",
+        "tam": 56,
+        "peso": 400,
+        "cap_H": 49,
+        "caixa_alta_com_acento": 79,
+        "bbox_acento": [
+          0,
+          4,
+          81,
+          83
+        ]
+      },
+      {
+        "fonte": "anton",
+        "tam": 64,
+        "peso": 400,
+        "cap_H": 56,
+        "caixa_alta_com_acento": 91,
+        "bbox_acento": [
+          0,
+          5,
+          92,
+          96
+        ]
+      }
+    ],
+    "cta_anton_96": {
+      "fonte": "anton",
+      "tam": 96,
+      "peso": 400,
+      "cap_H": 82,
+      "caixa_alta_com_acento": 136,
+      "bbox_acento": [
+        0,
+        7,
+        140,
+        143
+      ]
+    },
+    "watermark_anton_40": {
+      "fonte": "anton",
+      "tam": 40,
+      "peso": 400,
+      "cap_H": 35,
+      "caixa_alta_com_acento": 56,
+      "bbox_acento": [
+        0,
+        4,
+        57,
+        60
+      ]
+    }
+  },
+  "audio_stems": {
+    "voz_n": {
+      "I": -16.7,
+      "TP": -2.0,
+      "LRA": 2.2
+    },
+    "pre": {
+      "I": -17.1,
+      "TP": -1.0,
+      "LRA": 2.1
+    },
+    "mix": {
+      "I": -14.7,
+      "TP": -1.5,
+      "LRA": 1.8
+    },
+    "fundo_drone_mais_sfx": {
+      "I": -31.7,
+      "TP": -11.9,
+      "LRA": 3.0
+    },
+    "rms_voz_db": -17.0,
+    "rms_fundo_db": -30.04,
+    "diferenca_rms_fundo_vs_voz_db": -13.0,
+    "rms_fundo_nas_pausas_db": -29.85,
+    "rms_voz_ativa_db": -16.06,
+    "s_pausas_reais": 9.45,
+    "rms_ultimos_0_6s_pre_db": -39.11,
+    "rms_ultimos_0_1s_pre_db": -39.16
+  },
+  "eventos_som": {
+    "n_total": 45,
+    "tipos": {
+      "impacto": 10,
+      "pin": 4,
+      "tick": 25,
+      "whoosh": 6
+    },
+    "fora_do_ticks": [
+      [
+        "impacto",
+        0.05,
+        1.0
+      ],
+      [
+        "whoosh",
+        3.4,
+        1.0
+      ],
+      [
+        "whoosh",
+        8.25,
+        1.0
+      ],
+      [
+        "impacto",
+        11.15,
+        0.8
+      ],
+      [
+        "whoosh",
+        13.35,
+        1.0
+      ],
+      [
+        "pin",
+        13.5,
+        1.0
+      ],
+      [
+        "impacto",
+        14.0,
+        0.4
+      ],
+      [
+        "whoosh",
+        17.5,
+        0.9
+      ],
+      [
+        "pin",
+        17.65,
+        0.9
+      ],
+      [
+        "impacto",
+        23.1,
+        0.9
+      ],
+      [
+        "whoosh",
+        27.0,
+        0.9
+      ],
+      [
+        "pin",
+        27.5,
+        0.5
+      ],
+      [
+        "impacto",
+        28.65,
+        0.9
+      ],
+      [
+        "impacto",
+        30.35,
+        0.8
+      ],
+      [
+        "impacto",
+        31.95,
+        1.0
+      ],
+      [
+        "whoosh",
+        34.8,
+        0.9
+      ],
+      [
+        "pin",
+        35.0,
+        0.8
+      ],
+      [
+        "impacto",
+        37.8,
+        0.8
+      ],
+      [
+        "impacto",
+        38.45,
+        0.9
+      ],
+      [
+        "impacto",
+        42.85,
+        0.8
+      ]
+    ]
+  }
+}

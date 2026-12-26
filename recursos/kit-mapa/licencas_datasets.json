@@ -1,0 +1,25 @@
+{
+  "natural_earth": {
+    "license": "Public domain",
+    "purpose": "Base mundial de países",
+    "use_policy": "Registrar versão e fonte em cada projeto."
+  },
+  "ibge_brasil_ufs": {
+    "license": "Dados abertos do IBGE",
+    "purpose": "Limites das 27 unidades federativas brasileiras",
+    "use_policy": "Fonte administrativa padrão para mapas brasileiros; registrar data de acesso e referência temporal."
+  },
+  "datameet_india_districts_census_2011": {
+    "license": "CC BY 2.5 India",
+    "license_url": "http://creativecommons.org/licenses/by/2.5/in/",
+    "source": "https://github.com/datameet/maps/tree/master/Districts/Census_2011",
+    "source_note": "Taluk boundaries de GeoCommons/Bhuvan; fronteira externa derivada de PC 2014; nomes/extensões do Administrative Atlas of India/Census 2011.",
+    "use_policy": "Camada histórica 2011; não tratar como fronteiras atuais. Atribuição e link da licença obrigatórios. Conferir topologia, recorte e atributos."
+  },
+  "datameet_india_states_admin2": {
+    "license": "CC BY 4.0 (licença geral do repositório, salvo indicação específica)",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://github.com/datameet/maps/tree/master/States",
+    "use_policy": "Camada opcional; conferir atributos, codificação e limites antes de usar."
+  }
+}

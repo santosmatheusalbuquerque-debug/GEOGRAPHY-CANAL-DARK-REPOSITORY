@@ -1,0 +1,11 @@
+# Kit de mapas — dependencias do venv-mapa (Python 3.12)
+# Instaladas com: scripts/instalar_kit_mapa.ps1  (ou pip install -r dentro do venv)
+numpy==2.0.2
+pillow==11.3.0
+opencv-python==4.10.0.84
+requests>=2.31
+mercantile>=1.2
+shapely>=2.0
+pyproj>=3.6
+matplotlib>=3.8
+geopandas>=0.14

@@ -1,0 +1,14 @@
+{
+  "paises_50m.geojson": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+    "acessado": "2026-12-25",
+    "licenca": "Domínio público (Natural Earth)",
+    "fonte": "Natural Earth 1:50m Admin 0 Countries (nvkelso/natural-earth-vector)"
+  },
+  "brasil_ufs.geojson": {
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo+json&qualidade=intermediaria&intrarregiao=UF",
+    "acessado": "2026-12-25",
+    "licenca": "Dados abertos (IBGE)",
+    "fonte": "IBGE — API de Malhas v3, qualidade intermediária, intrarregião UF"
+  }
+}

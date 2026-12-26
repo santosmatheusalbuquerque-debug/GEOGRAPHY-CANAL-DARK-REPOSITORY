@@ -1,0 +1,1148 @@
+ .gitattributes                                     |   32 [32m+[m
+ .gitignore                                         |   46 [32m+[m
+ .opencode/agents/edit-labs-ai-clip-builder.md      |   62 [32m+[m
+ .opencode/agents/edit-labs-ai-clip-deduplicator.md |   49 [32m+[m
+ .opencode/agents/edit-labs-ai-clip-hunter.md       |   72 [32m+[m
+ .opencode/agents/edit-labs-ai-context-mapper.md    |   75 [32m+[m
+ .opencode/agents/edit-labs-ai-di-diretor.md        |  107 [32m+[m
+ .opencode/agents/edit-labs-ai-di-revisor-leigo.md  |   94 [32m+[m
+ .opencode/agents/edit-labs-ai-edit-director.md     |  114 [32m+[m
+ .opencode/agents/edit-labs-ai-tm-cacador-insets.md |   83 [32m+[m
+ .opencode/agents/edit-labs-ai-tm-diretor-motion.md |   87 [32m+[m
+ .opencode/agents/edit-labs-ai-tm-referencias.md    |   83 [32m+[m
+ .opencode/agents/edit-labs-ai-tm-som.md            |   73 [32m+[m
+ .opencode/edit-labs-ai/.claude-plugin/plugin.json  |    5 [32m+[m
+ .opencode/edit-labs-ai/README.md                   |  127 [32m+[m
+ .opencode/edit-labs-ai/REGRAS.md                   |  123 [32m+[m
+ .opencode/edit-labs-ai/agents/clip-builder.md      |   48 [32m+[m
+ .opencode/edit-labs-ai/agents/clip-deduplicator.md |   35 [32m+[m
+ .opencode/edit-labs-ai/agents/clip-hunter.md       |   58 [32m+[m
+ .opencode/edit-labs-ai/agents/context-mapper.md    |   61 [32m+[m
+ .opencode/edit-labs-ai/agents/di-diretor.md        |   92 [32m+[m
+ .opencode/edit-labs-ai/agents/di-revisor-leigo.md  |   88 [32m+[m
+ .opencode/edit-labs-ai/agents/edit-director.md     |  100 [32m+[m
+ .opencode/edit-labs-ai/agents/tm-cacador-insets.md |   62 [32m+[m
+ .opencode/edit-labs-ai/agents/tm-diretor-motion.md |   69 [32m+[m
+ .opencode/edit-labs-ai/agents/tm-referencias.md    |   65 [32m+[m
+ .opencode/edit-labs-ai/agents/tm-som.md            |   55 [32m+[m
+ .opencode/edit-labs-ai/bin/.gitattributes          |    4 [32m+[m
+ .opencode/edit-labs-ai/bin/clpy                    |   10 [32m+[m
+ .opencode/edit-labs-ai/bin/clpy.cmd                |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-ajustar-cortes       |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-ajustar-cortes.cmd   |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-checar-cortes        |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-checar-cortes.cmd    |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-conferir-qr          |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-conferir-qr.cmd      |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-desdividir           |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-desdividir.cmd       |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-preview              |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-preview.cmd          |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-respiro              |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-respiro.cmd          |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-retranscrever        |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-retranscrever.cmd    |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-testar-borda         |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cv-testar-borda.cmd     |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/cvpy                    |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/cvpy.cmd                |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/di                      |   11 [32m+[m
+ .opencode/edit-labs-ai/bin/di.cmd                  |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/editlabs-assets         |   32 [32m+[m
+ .opencode/edit-labs-ai/bin/editlabs-assets.cmd     |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/editlabs-baixar         |   53 [32m+[m
+ .opencode/edit-labs-ai/bin/editlabs-baixar.cmd     |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/editlabs-setup          |  105 [32m+[m
+ .opencode/edit-labs-ai/bin/editlabs-setup.cmd      |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/editlabs-verificar      |   11 [32m+[m
+ .opencode/edit-labs-ai/bin/editlabs-verificar.cmd  |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/mv-novo-projeto         |   22 [32m+[m
+ .opencode/edit-labs-ai/bin/mv-novo-projeto.cmd     |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/mvpy                    |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/mvpy.cmd                |    9 [32m+[m
+ .opencode/edit-labs-ai/bin/vch                     |    6 [32m+[m
+ .opencode/edit-labs-ai/bin/vch.cmd                 |    9 [32m+[m
+ .opencode/edit-labs-ai/docs/WINDOWS.md             |   75 [32m+[m
+ .../edit-labs-ai/docs/roadmap-processo.excalidraw  | 1808 [32m+++++++++++[m
+ .opencode/edit-labs-ai/docs/roadmap.md             |   47 [32m+[m
+ .opencode/edit-labs-ai/motor/colagem/GUIA_OLHO.md  |   40 [32m+[m
+ .opencode/edit-labs-ai/motor/colagem/LEIA.md       |   68 [32m+[m
+ .../edit-labs-ai/motor/colagem/blender_giro.py     |  254 [32m++[m
+ .opencode/edit-labs-ai/motor/colagem/camadas.py    |  555 [32m++++[m
+ .opencode/edit-labs-ai/motor/colagem/cena.py       |  423 [32m+++[m
+ .opencode/edit-labs-ai/motor/colagem/conferir.py   |   43 [32m+[m
+ .../edit-labs-ai/motor/colagem/conferir_figura.py  |  173 [32m+[m
+ .../edit-labs-ai/motor/colagem/folha_quadros.py    |   17 [32m+[m
+ .../edit-labs-ai/motor/colagem/grafico_som.py      |   50 [32m+[m
+ .../edit-labs-ai/motor/colagem/kit/CREDITOS.md     |   10 [32m+[m
+ .../motor/colagem/kit/papel_antigo.jpg             |  Bin [31m0[m -> [32m1707011[m bytes
+ .opencode/edit-labs-ai/motor/colagem/motor.py      |  743 [32m+++++[m
+ .opencode/edit-labs-ai/motor/colagem/pecas.py      |  328 [32m++[m
+ .opencode/edit-labs-ai/motor/colagem/qa.py         |   37 [32m+[m
+ .opencode/edit-labs-ai/motor/colagem/recorte.py    |   87 [32m+[m
+ .opencode/edit-labs-ai/motor/colagem/recorte.swift |   21 [32m+[m
+ .opencode/edit-labs-ai/motor/colagem/recursos.py   |   65 [32m+[m
+ .../motor/colagem/requirements-recorte.txt         |    3 [32m+[m
+ .../edit-labs-ai/motor/colagem/requirements.txt    |    6 [32m+[m
+ .opencode/edit-labs-ai/motor/colagem/som.py        |  160 [32m+[m
+ .opencode/edit-labs-ai/motor/colagem/som_auto.py   |  454 [32m+++[m
+ .opencode/edit-labs-ai/motor/colagem/sons_sint.py  |  283 [32m++[m
+ .opencode/edit-labs-ai/referencias/CATALOGO.md     |  151 [32m+[m
+ .opencode/edit-labs-ai/referencias/LEIA-ME.md      |   73 [32m+[m
+ .opencode/edit-labs-ai/referencias/LEIA.md         |   30 [32m+[m
+ .../analises/R03_two-parties-vox_ANALISE.md        |   59 [32m+[m
+ .../analises/R23_medicao-em-movimento.json         |   54 [32m+[m
+ ...R23_miraruido-new-promised-land-cap3_ANALISE.md |   74 [32m+[m
+ .../referencias/analises/vox-guia-de-estilo.md     |  107 [32m+[m
+ .../referencias/analises/vox-profissionais-2026.md |  149 [32m+[m
+ .../analises/vox-squeezing-trechos.json            |  208 [32m++[m
+ .../referencias/analises/vox-style-bible.md        |  448 [32m+++[m
+ .opencode/edit-labs-ai/referencias/catalogo.json   |  753 [32m+++++[m
+ .../edit-labs-ai/referencias/ferramentas/refs.py   |  225 [32m++[m
+ .../fichas-de-estilo/colagem-barroca.md            |   22 [32m+[m
+ .../fichas-de-estilo/colagem-documental.md         |   21 [32m+[m
+ .../fichas-de-estilo/documentario-dramatico.md     |   41 [32m+[m
+ .../referencias/fichas-de-estilo/flap-book-abas.md |   23 [32m+[m
+ .../fichas-de-estilo/gravura-bw-acento.md          |   24 [32m+[m
+ .../fichas-de-estilo/papel-cortado-camadas.md      |   23 [32m+[m
+ .../fichas-de-estilo/recorte-ritmo-textura.md      |   19 [32m+[m
+ .../fichas-de-estilo/regras-de-design.md           |  123 [32m+[m
+ .../referencias/fichas-de-estilo/vox-clean.md      |   36 [32m+[m
+ .../referencias/modelo/BRIEF_DE_ESTILO_modelo.md   |   48 [32m+[m
+ .../edit-labs-ai/referencias/paletas/paletas.json  |   87 [32m+[m
+ .opencode/edit-labs-ai/scripts/comum.sh            |   77 [32m+[m
+ .../edit-labs-ai/skills/colagem-camadas/SKILL.md   |  172 [32m+[m
+ .../3d/cranio-opengameart-cdmir/skull-obj.zip      |  Bin [31m0[m -> [32m9650720[m bytes
+ .../boxing-glove-jtoastie.glb                      |  Bin [31m0[m -> [32m101384[m bytes
+ .../boxing-gloves-zsky.glb                         |  Bin [31m0[m -> [32m61244[m bytes
+ .../skills/colagem-camadas/assets/CREDITOS.md      |   56 [32m+[m
+ .../skills/colagem-camadas/assets/PACOTES.txt      |    8 [32m+[m
+ .../skills/colagem-camadas/assets/RELEASE.md       |   48 [32m+[m
+ .../skills/colagem-camadas/exemplos/_caminhos.py   |   65 [32m+[m
+ .../colagem-camadas/exemplos/anatomia_blender.py   |   93 [32m+[m
+ .../skills/colagem-camadas/exemplos/cena_cranio.py |  429 [32m+++[m
+ .../colagem-camadas/exemplos/cena_espirro.py       |  876 [32m+++++[m
+ .../colagem-camadas/exemplos/cena_estalar.py       |  520 [32m+++[m
+ .../skills/colagem-camadas/exemplos/cena_homem3.py |  292 [32m++[m
+ .../skills/colagem-camadas/exemplos/cena_luva.py   |  169 [32m+[m
+ .../colagem-camadas/exemplos/cena_manequim.py      |  141 [32m+[m
+ .../skills/colagem-camadas/exemplos/cena_mapa.py   |  118 [32m+[m
+ .../colagem-camadas/exemplos/cena_subsolo.py       |  280 [32m++[m
+ .../skills/colagem-camadas/exemplos/cena_terra.py  |   81 [32m+[m
+ .../exemplos/cfg/cranio/cfg_camadas.json           |   77 [32m+[m
+ .../exemplos/cfg/cranio/cfg_giro_cerebro.json      |   26 [32m+[m
+ .../exemplos/cfg/cranio/cfg_giro_cranio.json       |   32 [32m+[m
+ .../exemplos/cfg/cranio/cfg_luva_soco.json         |   23 [32m+[m
+ .../exemplos/cfg/estalar/cfg_junta.json            |   80 [32m+[m
+ .../exemplos/cfg/estalar/cfg_mao2x.json            |   36 [32m+[m
+ .../exemplos/cfg/estalar/cfg_rig.json              |  155 [32m+[m
+ .../exemplos/cfg/homem/cfg_anat.json               |   80 [32m+[m
+ .../exemplos/cfg/homem/cfg_coracao.json            |   26 [32m+[m
+ .../exemplos/cfg/luva/cfg_giro.json                |   25 [32m+[m
+ .../colagem-camadas/exemplos/cfg/luva/cfg_mao.json |   56 [32m+[m
+ .../colagem-camadas/exemplos/cfg/subsolo/cfg.json  |  151 [32m+[m
+ .../colagem-camadas/exemplos/cfg/terra/cfg.json    |   40 [32m+[m
+ .../colagem-camadas/exemplos/cranio_blender.py     |  729 [32m+++++[m
+ .../exemplos/dados/estalar/palavras_bruto.json     |  482 [32m+++[m
+ .../colagem-camadas/exemplos/dados/estalar/voz.mp3 |  Bin [31m0[m -> [32m561319[m bytes
+ .../exemplos/dados/mapa/CREDITOS.md                |    9 [32m+[m
+ .../dados/mapa/ne_110m_admin_0_countries.geojson   |    1 [32m+[m
+ .../colagem-camadas/exemplos/espirro_pecas.py      |  477 [32m+++[m
+ .../colagem-camadas/exemplos/espirro_pecas2.py     |  154 [32m+[m
+ .../colagem-camadas/exemplos/garganta_blender.py   |  240 [32m++[m
+ .../colagem-camadas/exemplos/garganta_glb.py       |   52 [32m+[m
+ .../colagem-camadas/exemplos/garganta_pecas.py     |  166 [32m+[m
+ .../colagem-camadas/exemplos/garganta_render.py    |   90 [32m+[m
+ .../colagem-camadas/exemplos/homem2_blender.py     |  927 [32m++++++[m
+ .../colagem-camadas/exemplos/homem2_textura.py     |  133 [32m+[m
+ .../colagem-camadas/exemplos/homem3_pecas.py       |   83 [32m+[m
+ .../colagem-camadas/exemplos/homem3_poses_ia.py    |  147 [32m+[m
+ .../colagem-camadas/exemplos/homem3_quadros.py     |  227 [32m++[m
+ .../colagem-camadas/exemplos/junta_blender.py      |  177 [32m+[m
+ .../colagem-camadas/exemplos/manequim_pecas.py     |  114 [32m+[m
+ .../skills/colagem-camadas/exemplos/mao_blender.py |  112 [32m+[m
+ .../colagem-camadas/exemplos/mao_rig_blender.py    |  279 [32m++[m
+ .../skills/colagem-camadas/exemplos/mapa_papel.py  |  217 [32m++[m
+ .../colagem-camadas/exemplos/ouvido_blender.py     |  101 [32m+[m
+ .../skills/colagem-camadas/exemplos/preparar.py    |  138 [32m+[m
+ .../colagem-camadas/exemplos/subsolo_pecas.py      |   76 [32m+[m
+ .../colagem-camadas/exemplos/terra_blender.py      |   92 [32m+[m
+ .../colagem-camadas/exemplos/teste_rapido.py       |   76 [32m+[m
+ .../skills/colagem-camadas/modelos/objetos3d.py    |  143 [32m+[m
+ .../colagem-camadas/modelos/objetos_blender.py     |  158 [32m+[m
+ .../colagem-camadas/modelos/presal_blender.py      |  143 [32m+[m
+ .../colagem-camadas/modelos/refinaria_blender.py   |  112 [32m+[m
+ .../colagem-camadas/referencias/FONTES_3D.md       |   54 [32m+[m
+ .../colagem-camadas/referencias/FONTES_PRANCHAS.md |   57 [32m+[m
+ .../skills/colagem-camadas/referencias/TECNICA.md  |  258 [32m++[m
+ .../referencias/portao-de-qualidade.md             |   35 [32m+[m
+ .../referencias/receitas-por-assunto.md            |   60 [32m+[m
+ .../referencias/referencia-manequim.md             |   35 [32m+[m
+ .../skills/colagem-camadas/requirements.txt        |    2 [32m+[m
+ .../edit-labs-ai/skills/colagem-historia/SKILL.md  |  126 [32m+[m
+ .../skills/colagem-historia/modelos/LEIA.md        |  127 [32m+[m
+ .../colagem-historia/modelos/reel_napoleao.py      |  465 [32m+++[m
+ .../colagem-historia/modelos/reel_regua_tempo.py   |  397 [32m+++[m
+ .../skills/colagem-historia/modelos/reel_rota.py   |  252 [32m++[m
+ .../skills/colagem-historia/referencias/estilo.md  |  111 [32m+[m
+ .../colagem-historia/referencias/exemplos.md       |   75 [32m+[m
+ .../colagem-historia/referencias/guia-do-olho.md   |   40 [32m+[m
+ .../referencias/pesquisa-e-licencas.md             |   84 [32m+[m
+ .../colagem-historia/referencias/som-sem-voz.md    |   50 [32m+[m
+ .../skills/colagem-historia/requirements.txt       |    5 [32m+[m
+ .../edit-labs-ai/skills/corte-viral/INSTALAR.md    |   16 [32m+[m
+ .../edit-labs-ai/skills/corte-viral/REGRAS.md      |  104 [32m+[m
+ .opencode/edit-labs-ai/skills/corte-viral/SKILL.md |  137 [32m+[m
+ .../skills/corte-viral/agentes/clip-builder.md     |   48 [32m+[m
+ .../corte-viral/agentes/clip-deduplicator.md       |   35 [32m+[m
+ .../skills/corte-viral/agentes/clip-hunter.md      |   58 [32m+[m
+ .../skills/corte-viral/agentes/context-mapper.md   |   61 [32m+[m
+ .../skills/corte-viral/agentes/edit-director.md    |  100 [32m+[m
+ .../corte-viral/config/caption_styles/clean.yaml   |   15 [32m+[m
+ .../skills/corte-viral/config/default.yaml         |  164 [32m+[m
+ .../config/platforms/cross-platform.yaml           |   15 [32m+[m
+ .../config/platforms/instagram-reels.yaml          |   15 [32m+[m
+ .../corte-viral/config/platforms/tiktok.yaml       |   15 [32m+[m
+ .../corte-viral/config/profiles/authority.yaml     |   13 [32m+[m
+ .../corte-viral/config/profiles/conflict.yaml      |   13 [32m+[m
+ .../corte-viral/config/profiles/contrarian.yaml    |   14 [32m+[m
+ .../corte-viral/config/profiles/fast_answer.yaml   |   13 [32m+[m
+ .../skills/corte-viral/config/profiles/humor.yaml  |   13 [32m+[m
+ .../corte-viral/config/profiles/long_clip.yaml     |   10 [32m+[m
+ .../skills/corte-viral/config/profiles/money.yaml  |   14 [32m+[m
+ .../corte-viral/config/profiles/opinion.yaml       |   13 [32m+[m
+ .../corte-viral/config/profiles/revelation.yaml    |   14 [32m+[m
+ .../skills/corte-viral/config/profiles/story.yaml  |   14 [32m+[m
+ .../config/profiles/transformation.yaml            |   13 [32m+[m
+ .../corte-viral/config/profiles/tutorial.yaml      |   14 [32m+[m
+ .../skills/corte-viral/config/testing/smoke.yaml   |   87 [32m+[m
+ .../skills/corte-viral/docs/01-principios.md       |  136 [32m+[m
+ .../corte-viral/docs/02-psicologia-do-feed.md      |  285 [32m++[m
+ .../corte-viral/docs/03-arquitetura-do-harness.md  |  184 [32m++[m
+ .../corte-viral/docs/04-pipeline-passo-a-passo.md  |  250 [32m++[m
+ .../corte-viral/docs/05-regras-de-selecao.md       |  190 [32m++[m
+ .../skills/corte-viral/docs/06-regras-de-edicao.md |  225 [32m++[m
+ .../skills/corte-viral/docs/07-legendas-e-audio.md |  134 [32m+[m
+ .../corte-viral/docs/08-entregaveis-e-pastas.md    |  109 [32m+[m
+ .../skills/corte-viral/docs/09-testes-e-evals.md   |  130 [32m+[m
+ .../corte-viral/docs/10-limitacoes-e-riscos.md     |   94 [32m+[m
+ .../corte-viral/docs/11-operacao-no-claude-code.md |   59 [32m+[m
+ .../skills/corte-viral/docs/12-erros-conhecidos.md |  133 [32m+[m
+ .../skills/corte-viral/docs/GLOSSARIO.md           |   25 [32m+[m
+ .../skills/corte-viral/docs/SOURCES.md             |   87 [32m+[m
+ .../skills/corte-viral/examples/minimal/README.md  |   15 [32m+[m
+ .../examples/minimal/fixtures/04-context-map.json  |   25 [32m+[m
+ .../minimal/fixtures/05-viral-moments.json         |   18 [32m+[m
+ .../examples/minimal/fixtures/06-candidates.json   |   39 [32m+[m
+ .../examples/minimal/fixtures/07-feed-review.json  |   43 [32m+[m
+ .../examples/minimal/fixtures/09-blind-review.json |   17 [32m+[m
+ .../minimal/fixtures/10-deduplication.json         |    1 [32m+[m
+ .../examples/minimal/fixtures/11-edit-plans.json   |   20 [32m+[m
+ .../minimal/fixtures/12-quality-review.json        |   15 [32m+[m
+ .../corte-viral/examples/minimal/transcript.srt    |   15 [32m+[m
+ .../skills/corte-viral/fases/1-momentos.md         |  144 [32m+[m
+ .../skills/corte-viral/fases/2-cortes.md           |  130 [32m+[m
+ .../skills/corte-viral/fases/3-vertical.md         |  130 [32m+[m
+ .../skills/corte-viral/fases/4-entrega.md          |  103 [32m+[m
+ .../corte-viral/ferramentas/ajustar_cortes.py      |  111 [32m+[m
+ .../corte-viral/ferramentas/checar_cortes.py       |  109 [32m+[m
+ .../skills/corte-viral/ferramentas/conferir_qr.py  |   86 [32m+[m
+ .../skills/corte-viral/ferramentas/desdividir.py   |  154 [32m+[m
+ .../skills/corte-viral/ferramentas/preview.py      |   62 [32m+[m
+ .../skills/corte-viral/ferramentas/respiro.py      |  157 [32m+[m
+ .../corte-viral/ferramentas/retranscrever.py       |   67 [32m+[m
+ .../skills/corte-viral/ferramentas/testar_borda.py |   51 [32m+[m
+ .../skills/corte-viral/models/LICENSE-YuNet.txt    |   25 [32m+[m
+ .../models/face_detection_yunet_2023mar.onnx       |  Bin [31m0[m -> [32m232589[m bytes
+ .../skills/corte-viral/prompts/clip_builder.md     |    3 [32m+[m
+ .../skills/corte-viral/prompts/clip_hunter.md      |    3 [32m+[m
+ .../skills/corte-viral/prompts/context_mapper.md   |    3 [32m+[m
+ .../skills/corte-viral/prompts/edit_director.md    |    3 [32m+[m
+ .../skills/corte-viral/requirements.txt            |   14 [32m+[m
+ .../corte-viral/schemas/blind-review.schema.json   |   72 [32m+[m
+ .../schemas/clip-candidates.schema.json            |  315 [32m++[m
+ .../corte-viral/schemas/context-map.schema.json    |  116 [32m+[m
+ .../corte-viral/schemas/deduplication.schema.json  |   60 [32m+[m
+ .../corte-viral/schemas/edit-plans.schema.json     |  106 [32m+[m
+ .../corte-viral/schemas/feed-review.schema.json    |  156 [32m+[m
+ .../corte-viral/schemas/final-clips.schema.json    |  316 [32m++[m
+ .../skills/corte-viral/schemas/media.schema.json   |   16 [32m+[m
+ .../schemas/output-verification.schema.json        |   44 [32m+[m
+ .../corte-viral/schemas/quality-review.schema.json |   28 [32m+[m
+ .../corte-viral/schemas/run-manifest.schema.json   |   58 [32m+[m
+ .../schemas/technical-audit.schema.json            |  113 [32m+[m
+ .../corte-viral/schemas/transcript.schema.json     |  105 [32m+[m
+ .../corte-viral/schemas/viral-moments.schema.json  |   71 [32m+[m
+ .../corte-viral/schemas/visual-index.schema.json   |   17 [32m+[m
+ .../skills/corte-viral/scripts/__init__.py         |    0
+ .../skills/corte-viral/scripts/active_speaker.py   |  169 [32m+[m
+ .../skills/corte-viral/scripts/autoframe.py        |  147 [32m+[m
+ .../skills/corte-viral/scripts/digest.py           |  190 [32m++[m
+ .../skills/corte-viral/scripts/extract_audio.py    |   19 [32m+[m
+ .../skills/corte-viral/scripts/framing.py          |  177 [32m+[m
+ .../skills/corte-viral/scripts/media_probe.py      |   80 [32m+[m
+ .../skills/corte-viral/scripts/metrics.py          |  242 [32m++[m
+ .../corte-viral/scripts/normalize_transcript.py    |  448 [32m+++[m
+ .../skills/corte-viral/scripts/output_qc.py        |  298 [32m++[m
+ .../skills/corte-viral/scripts/preflight.py        |   63 [32m+[m
+ .../skills/corte-viral/scripts/render.py           |  296 [32m++[m
+ .../skills/corte-viral/scripts/reports.py          |  209 [32m++[m
+ .../skills/corte-viral/scripts/subtitles.py        |  294 [32m++[m
+ .../skills/corte-viral/scripts/transcribe.py       |   77 [32m+[m
+ .../skills/corte-viral/scripts/utils.py            |  273 [32m++[m
+ .../skills/corte-viral/scripts/validation.py       |  304 [32m++[m
+ .../edit-labs-ai/skills/corte-viral/scripts/vch.py |  717 [32m++++[m
+ .../skills/corte-viral/scripts/visual_index.py     |  128 [32m+[m
+ .../corte-viral/templates/edit-plan.example.json   |   40 [32m+[m
+ .../corte-viral/templates/final-clips.example.json |   60 [32m+[m
+ .../skills/corte-viral/templates/run-manifest.json |   18 [32m+[m
+ .../skills/corte-viral/templates/user-brief.yaml   |   19 [32m+[m
+ .../skills/corte-viral/tests/__init__.py           |    0
+ .../skills/corte-viral/tests/smoke_test.sh         |   35 [32m+[m
+ .../skills/corte-viral/tests/test_autoframe.py     |   66 [32m+[m
+ .../corte-viral/tests/test_config_and_modes.py     |   73 [32m+[m
+ .../skills/corte-viral/tests/test_finalize.py      |   86 [32m+[m
+ .../skills/corte-viral/tests/test_layout_cover.py  |   41 [32m+[m
+ .../skills/corte-viral/tests/test_metrics.py       |   51 [32m+[m
+ .../tests/test_normalize_and_validation.py         |   84 [32m+[m
+ .../skills/corte-viral/tests/test_output_qc.py     |   83 [32m+[m
+ .../corte-viral/tests/test_project_structure.py    |   39 [32m+[m
+ .../skills/corte-viral/tests/test_subtitles.py     |   64 [32m+[m
+ .../skills/corte-viral/tests/test_utils.py         |   49 [32m+[m
+ .../skills/corte-viral/tests/test_vtt_e_legenda.py |  105 [32m+[m
+ .opencode/edit-labs-ai/skills/corte-viral/vch      |   32 [32m+[m
+ .../edit-labs-ai/skills/corte-viral/verificar.py   |  247 [32m++[m
+ .../skills/decupagem-inteligente/SKILL.md          |  134 [32m+[m
+ .../skills/decupagem-inteligente/fases/0-brief.md  |   68 [32m+[m
+ .../decupagem-inteligente/fases/1-leitura.md       |   48 [32m+[m
+ .../decupagem-inteligente/fases/2-decupagem.md     |   59 [32m+[m
+ .../skills/decupagem-inteligente/fases/3-corte.md  |   61 [32m+[m
+ .../skills/decupagem-inteligente/fases/4-plano.md  |   39 [32m+[m
+ .../decupagem-inteligente/fases/5-rabiscos.md      |   46 [32m+[m
+ .../skills/decupagem-inteligente/fases/6-motion.md |   26 [32m+[m
+ .../skills/decupagem-inteligente/fases/7-master.md |   34 [32m+[m
+ .../decupagem-inteligente/memoria/RETOMADA.md      |   35 [32m+[m
+ .../decupagem-inteligente/memoria/projetos.json    |    4 [32m+[m
+ .../decupagem-inteligente/memoria/regua.yaml       |   76 [32m+[m
+ .../memoria/templates/DIARIO.md                    |    4 [32m+[m
+ .../memoria/templates/PLANO_MOTION.md              |   61 [32m+[m
+ .../memoria/templates/config.yaml                  |   23 [32m+[m
+ .../skills/decupagem-inteligente/papeis/diretor.md |   92 [32m+[m
+ .../decupagem-inteligente/papeis/revisor-leigo.md  |   88 [32m+[m
+ .../referencias/armadilhas.md                      |  377 [32m+++[m
+ .../decupagem-inteligente/referencias/formatos.md  |   59 [32m+[m
+ .../referencias/portabilidade.md                   |   36 [32m+[m
+ .../referencias/regras-de-corte.md                 |   44 [32m+[m
+ .../decupagem-inteligente/referencias/retakes.md   |   42 [32m+[m
+ .../referencias/verificacao.md                     |   69 [32m+[m
+ .../decupagem-inteligente/requirements-mlx.txt     |    4 [32m+[m
+ .../skills/decupagem-inteligente/requirements.txt  |    9 [32m+[m
+ .../schemas/decisoes.schema.json                   |  299 [32m++[m
+ .../decupagem-inteligente/schemas/edl.schema.json  |  106 [32m+[m
+ .../schemas/laudo.schema.json                      |   70 [32m+[m
+ .../schemas/palavras.schema.json                   |   66 [32m+[m
+ .../schemas/run-manifest.schema.json               |   49 [32m+[m
+ .../schemas/verificacao.schema.json                |   49 [32m+[m
+ .../decupagem-inteligente/scripts/amostrar.py      |   45 [32m+[m
+ .../decupagem-inteligente/scripts/auditar.py       |  204 [32m++[m
+ .../decupagem-inteligente/scripts/autorrejeitar.py |  133 [32m+[m
+ .../skills/decupagem-inteligente/scripts/comum.py  |  644 [32m++++[m
+ .../skills/decupagem-inteligente/scripts/di.py     |   74 [32m+[m
+ .../skills/decupagem-inteligente/scripts/digest.py |  121 [32m+[m
+ .../skills/decupagem-inteligente/scripts/edl.py    |  854 [32m+++++[m
+ .../decupagem-inteligente/scripts/entregar.py      |   67 [32m+[m
+ .../skills/decupagem-inteligente/scripts/estado.py |   94 [32m+[m
+ .../decupagem-inteligente/scripts/exportar.py      |  280 [32m++[m
+ .../decupagem-inteligente/scripts/instalar.py      |  185 [32m++[m
+ .../skills/decupagem-inteligente/scripts/laudo.py  |  342 [32m++[m
+ .../skills/decupagem-inteligente/scripts/motion.py |  300 [32m++[m
+ .../decupagem-inteligente/scripts/pacote_leigo.py  |  294 [32m++[m
+ .../skills/decupagem-inteligente/scripts/portao.py |  464 [32m+++[m
+ .../decupagem-inteligente/scripts/preparar.py      |  259 [32m++[m
+ .../decupagem-inteligente/scripts/render_corte.py  |  256 [32m++[m
+ .../decupagem-inteligente/scripts/retakes.py       |  315 [32m++[m
+ .../decupagem-inteligente/scripts/revisor.py       |  191 [32m++[m
+ .../decupagem-inteligente/scripts/silencio.py      |  156 [32m+[m
+ .../decupagem-inteligente/scripts/transcrever.py   |  359 [32m++[m
+ .../scripts/verificar_corte.py                     |  422 [32m+++[m
+ .../scripts/verificar_motion.py                    |  238 [32m++[m
+ .../scripts/verificar_plano.py                     |  401 [32m+++[m
+ .../edit-labs-ai/skills/edit-labs-ai/SKILL.md      |   97 [32m+[m
+ .../edit-labs-ai/skills/edit-labs-ai/cortes.md     |  184 [32m++[m
+ .../edit-labs-ai/skills/explicador-vox/SKILL.md    |  147 [32m+[m
+ .../skills/explicador-vox/exemplo/CREDITOS.md      |   12 [32m+[m
+ .../skills/explicador-vox/exemplo/palavras.json    |  379 [32m+++[m
+ .../explicador-vox/exemplo/pecas/artigo_0.png      |  Bin [31m0[m -> [32m100919[m bytes
+ .../explicador-vox/exemplo/pecas/cabeca_cima.png   |  Bin [31m0[m -> [32m739516[m bytes
+ .../explicador-vox/exemplo/pecas/cerebro_cima.png  |  Bin [31m0[m -> [32m392045[m bytes
+ .../exemplo/pecas/cerebro_torcido_1.png            |  Bin [31m0[m -> [32m360582[m bytes
+ .../exemplo/pecas/cerebro_torcido_2.png            |  Bin [31m0[m -> [32m355594[m bytes
+ .../skills/explicador-vox/exemplo/pecas/chave.png  |  Bin [31m0[m -> [32m122849[m bytes
+ .../explicador-vox/exemplo/pecas/cranio_cima.png   |  Bin [31m0[m -> [32m293569[m bytes
+ .../explicador-vox/exemplo/pecas/fita_100.png      |  Bin [31m0[m -> [32m131098[m bytes
+ .../explicador-vox/exemplo/pecas/fita_25.png       |  Bin [31m0[m -> [32m49107[m bytes
+ .../explicador-vox/exemplo/pecas/fita_50.png       |  Bin [31m0[m -> [32m76432[m bytes
+ .../explicador-vox/exemplo/pecas/fita_75.png       |  Bin [31m0[m -> [32m103425[m bytes
+ .../explicador-vox/exemplo/pecas/foto_gancho.png   |  Bin [31m0[m -> [32m1150193[m bytes
+ .../skills/explicador-vox/exemplo/pecas/luva.png   |  Bin [31m0[m -> [32m1321521[m bytes
+ .../explicador-vox/exemplo/pecas/ombros_cima.png   |  Bin [31m0[m -> [32m908639[m bytes
+ .../skills/explicador-vox/exemplo/pecas/pino.png   |  Bin [31m0[m -> [32m16222[m bytes
+ .../skills/explicador-vox/exemplo/plano.json       | 3414 [32m++++++++++++++++++++[m
+ .../explicador-vox/ferramentas/gera_plano.py       |  394 [32m+++[m
+ .../explicador-vox/ferramentas/invideo_ops.py      |  382 [32m+++[m
+ .../skills/explicador-vox/ferramentas/pecas.py     |  362 [32m+++[m
+ .../skills/explicador-vox/ferramentas/previa.py    |  207 [32m++[m
+ .../explicador-vox/ferramentas/separar_lizars.py   |  122 [32m+[m
+ .../skills/explicador-vox/ferramentas/som.py       |  222 [32m++[m
+ .../skills/explicador-vox/referencias/invideo.md   |   82 [32m+[m
+ .../explicador-vox/referencias/plano-exemplo.md    |  160 [32m+[m
+ .../skills/explicador-vox/referencias/regua.md     |  173 [32m+[m
+ .../skills/explicador-vox/requirements.txt         |    5 [32m+[m
+ .../edit-labs-ai/skills/motion-arquivo/INSTALAR.md |   19 [32m+[m
+ .../edit-labs-ai/skills/motion-arquivo/SKILL.md    |  137 [32m+[m
+ .../skills/motion-arquivo/exemplo/README.md        |   25 [32m+[m
+ .../skills/motion-arquivo/exemplo/hedy/README.md   |   29 [32m+[m
+ .../motion-arquivo/exemplo/hedy/cena_sob_medida.py |  668 [32m++++[m
+ .../skills/motion-arquivo/exemplo/hedy/plano.json  |  494 [32m+++[m
+ .../motion-arquivo/exemplo/hedy/teste_hedy.py      |   71 [32m+[m
+ .../exemplo/plano_teste_pipeline.json              |   17 [32m+[m
+ .../skills/motion-arquivo/fases/0-projeto.md       |   33 [32m+[m
+ .../skills/motion-arquivo/fases/1-voz.md           |   16 [32m+[m
+ .../skills/motion-arquivo/fases/2-plano.md         |   28 [32m+[m
+ .../skills/motion-arquivo/fases/3-assets.md        |   25 [32m+[m
+ .../skills/motion-arquivo/fases/4-cenas.md         |   17 [32m+[m
+ .../skills/motion-arquivo/fases/5-render.md        |   40 [32m+[m
+ .../skills/motion-arquivo/ferramentas/_caminho.py  |   31 [32m+[m
+ .../motion-arquivo/ferramentas/assets_locais.py    |  100 [32m+[m
+ .../motion-arquivo/ferramentas/baixar_asset.py     |   27 [32m+[m
+ .../skills/motion-arquivo/ferramentas/batidas.py   |   83 [32m+[m
+ .../motion-arquivo/ferramentas/buscar_assets.py    |   65 [32m+[m
+ .../ferramentas/catalogar_efeitos.py               |  197 [32m++[m
+ .../ferramentas/catalogar_trilhas.py               |  146 [32m+[m
+ .../motion-arquivo/ferramentas/cenas_iguais.py     |  127 [32m+[m
+ .../skills/motion-arquivo/ferramentas/comparar.py  |   56 [32m+[m
+ .../motion-arquivo/ferramentas/compor_trilha.py    |  215 [32m++[m
+ .../motion-arquivo/ferramentas/folha_quadros.py    |   50 [32m+[m
+ .../skills/motion-arquivo/ferramentas/melhorar.py  |  120 [32m+[m
+ .../skills/motion-arquivo/ferramentas/mixar.py     |  787 [32m+++++[m
+ .../motion-arquivo/ferramentas/montar_entrega.py   |   47 [32m+[m
+ .../motion-arquivo/ferramentas/ouvir_trilha.py     |  164 [32m+[m
+ .../motion-arquivo/ferramentas/pdf_png.swift       |   20 [32m+[m
+ .../motion-arquivo/ferramentas/prova_efeitos.py    |   88 [32m+[m
+ .../motion-arquivo/ferramentas/recorte.swift       |   66 [32m+[m
+ .../skills/motion-arquivo/ferramentas/render.py    |   55 [32m+[m
+ .../motion-arquivo/ferramentas/som_biblioteca.py   |  259 [32m++[m
+ .../motion-arquivo/ferramentas/transcrever.py      |   23 [32m+[m
+ .../skills/motion-arquivo/ferramentas/triptico.py  |   44 [32m+[m
+ .../motion-arquivo/ferramentas/zona_segura.py      |  129 [32m+[m
+ .../skills/motion-arquivo/motor/desenho.py         |  609 [32m++++[m
+ .../motion-arquivo/motor/familia_a/__init__.py     |   19 [32m+[m
+ .../motor/familia_a/c1_background.py               |  217 [32m++[m
+ .../motion-arquivo/motor/familia_a/c2_letras.py    |  240 [32m++[m
+ .../motion-arquivo/motor/familia_a/c3_style.py     |  343 [32m++[m
+ .../motion-arquivo/motor/familia_a/c4_filtro.py    |  116 [32m+[m
+ .../motor/familia_a/c5_movimentos.py               |   46 [32m+[m
+ .../motion-arquivo/motor/familia_a/c6_motion.py    |  120 [32m+[m
+ .../motion-arquivo/motor/familia_a/compor.py       |   17 [32m+[m
+ .../skills/motion-arquivo/motor/familia_a/tempo.py |   31 [32m+[m
+ .../motor/fontes/InstrumentSerif-Italic.ttf        |  Bin [31m0[m -> [32m35876[m bytes
+ .../motor/fontes/InstrumentSerif-Regular.ttf       |  Bin [31m0[m -> [32m62284[m bytes
+ .../motor/fontes/Inter[opsz,wght].ttf              |  Bin [31m0[m -> [32m876576[m bytes
+ .../motor/fontes/OFL-InstrumentSerif.txt           |   93 [32m+[m
+ .../motion-arquivo/motor/fontes/OFL-Inter.txt      |   93 [32m+[m
+ .../skills/motion-arquivo/motor/kit/moldura.png    |  Bin [31m0[m -> [32m1038734[m bytes
+ .../motion-arquivo/motor/kit/moldura_furo.npy      |  Bin [31m0[m -> [32m160[m bytes
+ .../motion-arquivo/motor/kit/papel_amassado.png    |  Bin [31m0[m -> [32m2753781[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/baque.wav  |  Bin [31m0[m -> [32m61484[m bytes
+ .../motion-arquivo/motor/kit/sfx/chicote.wav       |  Bin [31m0[m -> [32m65324[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/clique.wav |  Bin [31m0[m -> [32m23084[m bytes
+ .../motion-arquivo/motor/kit/sfx/digitar.wav       |  Bin [31m0[m -> [32m96044[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/giz.wav    |  Bin [31m0[m -> [32m69164[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/glitch.wav |  Bin [31m0[m -> [32m119084[m bytes
+ .../motion-arquivo/motor/kit/sfx/obturador.wav     |  Bin [31m0[m -> [32m30764[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/papel.wav  |  Bin [31m0[m -> [32m80684[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/pop.wav    |  Bin [31m0[m -> [32m26924[m bytes
+ .../motion-arquivo/motor/kit/sfx/sub_boom.wav      |  Bin [31m0[m -> [32m211244[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/swish.wav  |  Bin [31m0[m -> [32m53804[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/tique.wav  |  Bin [31m0[m -> [32m7724[m bytes
+ .../skills/motion-arquivo/motor/kit/sfx/whoosh.wav |  Bin [31m0[m -> [32m96044[m bytes
+ .../motor/kit/som_biblioteca.modelo.json           |   24 [32m+[m
+ .../motor/kit/som_catalogo.modelo.json             |   14 [32m+[m
+ .../motor/kit/som_escolha.modelo.json              |   10 [32m+[m
+ .../skills/motion-arquivo/motor/planos.py          | 2093 [32m++++++++++++[m
+ .../skills/motion-arquivo/motor/planos_desenho.py  |  191 [32m++[m
+ .../skills/motion-arquivo/motor/planos_galeria.py  |  556 [32m++++[m
+ .../skills/motion-arquivo/motor/planos_noticia.py  | 1703 [32m++++++++++[m
+ .../skills/motion-arquivo/motor/planos_objeto.py   |  331 [32m++[m
+ .../skills/motion-arquivo/motor/planos_video.py    |  202 [32m++[m
+ .../skills/motion-arquivo/motor/projeto.py         |  167 [32m+[m
+ .../skills/motion-arquivo/motor/som.py             |  401 [32m+++[m
+ .../motion-arquivo/referencias/armadilhas.md       |   42 [32m+[m
+ .../skills/motion-arquivo/referencias/assets.md    |   97 [32m+[m
+ .../skills/motion-arquivo/referencias/gramatica.md |  198 [32m++[m
+ .../motion-arquivo/referencias/medir-referencia.md |   21 [32m+[m
+ .../skills/motion-arquivo/referencias/planos.md    |  519 [32m+++[m
+ .../motion-arquivo/referencias/rubricas-diretor.md |   32 [32m+[m
+ .../skills/motion-arquivo/referencias/som.md       |  130 [32m+[m
+ .../skills/motion-arquivo/referencias/texto.md     |   81 [32m+[m
+ .../skills/motion-arquivo/requirements.txt         |    8 [32m+[m
+ .../skills/motion-arquivo/verificar.py             |  206 [32m++[m
+ .../edit-labs-ai/skills/motion-vox/IDENTIDADE.md   |   82 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/INSTALAR.md     |    8 [32m+[m
+ .opencode/edit-labs-ai/skills/motion-vox/SKILL.md  |  533 [32m+++[m
+ .../skills/motion-vox/assets/A02_CLOCK.png         |  Bin [31m0[m -> [32m1666294[m bytes
+ .../skills/motion-vox/assets/A03_TAPE.png          |  Bin [31m0[m -> [32m2118311[m bytes
+ .../skills/motion-vox/assets/A04_CLIPS.png         |  Bin [31m0[m -> [32m2906927[m bytes
+ .../skills/motion-vox/assets/A05_CARD.png          |  Bin [31m0[m -> [32m1881727[m bytes
+ .../skills/motion-vox/assets/A06_CAVE.png          |  Bin [31m0[m -> [32m3500810[m bytes
+ .../skills/motion-vox/assets/A07_IDEA.png          |  Bin [31m0[m -> [32m2686101[m bytes
+ .../skills/motion-vox/assets/A08_BOX.png           |  Bin [31m0[m -> [32m2124861[m bytes
+ .../skills/motion-vox/assets/A09_STACK.png         |  Bin [31m0[m -> [32m1049534[m bytes
+ .../skills/motion-vox/assets/A10_SCRAPS.png        |  Bin [31m0[m -> [32m775583[m bytes
+ .../skills/motion-vox/assets/A11_NIGHT.png         |  Bin [31m0[m -> [32m2443733[m bytes
+ .../skills/motion-vox/assets/A12_KEYBOARD.png      |  Bin [31m0[m -> [32m1436346[m bytes
+ .../skills/motion-vox/assets/A13_EMPTY.png         |  Bin [31m0[m -> [32m2594557[m bytes
+ .../skills/motion-vox/assets/A14_CRT.png           |  Bin [31m0[m -> [32m2670179[m bytes
+ .../skills/motion-vox/assets/A14_CRT_screen.npy    |  Bin [31m0[m -> [32m192[m bytes
+ .../skills/motion-vox/assets/A15_MONEY_STACK.png   |  Bin [31m0[m -> [32m3028257[m bytes
+ .../skills/motion-vox/assets/A17_MONEY_FEW.png     |  Bin [31m0[m -> [32m2640787[m bytes
+ .../skills/motion-vox/assets/BG_PAPER.png          |  Bin [31m0[m -> [32m4313719[m bytes
+ .../skills/motion-vox/assets/MANIFESTO.md          |   51 [32m+[m
+ .../skills/motion-vox/biblioteca/CATALOGO.json     |  303 [32m++[m
+ .../biblioteca/png/ETIQUETA_GRATIS_v2.png          |  Bin [31m0[m -> [32m4039265[m bytes
+ .../biblioteca/png/ETIQUETA_PRECO_v2.png           |  Bin [31m0[m -> [32m2707377[m bytes
+ .../motion-vox/biblioteca/png/FICHA_PAUTADA_v1.png |  Bin [31m0[m -> [32m2915888[m bytes
+ .../motion-vox/biblioteca/png/FOLHA_A4_v2.png      |  Bin [31m0[m -> [32m4333539[m bytes
+ .../biblioteca/png/FRAGMENTOS_TEXTO_v2.png         |  Bin [31m0[m -> [32m4764153[m bytes
+ .../biblioteca/png/LAPTOP_FECHADO_v1.png           |  Bin [31m0[m -> [32m3225792[m bytes
+ .../biblioteca/png/MANUAL_ESPIRAL_v1.png           |  Bin [31m0[m -> [32m3912433[m bytes
+ .../motion-vox/biblioteca/png/MAOS_TECLADO_v1.png  |  Bin [31m0[m -> [32m3989598[m bytes
+ .../motion-vox/biblioteca/png/MAO_CABO_v1.png      |  Bin [31m0[m -> [32m2090912[m bytes
+ .../motion-vox/biblioteca/png/MAO_PDF_v2.png       |  Bin [31m0[m -> [32m2516795[m bytes
+ .../motion-vox/biblioteca/png/MAO_PILHA_v1.png     |  Bin [31m0[m -> [32m3759442[m bytes
+ .../motion-vox/biblioteca/png/PAGINA_DENSA_v1.png  |  Bin [31m0[m -> [32m4536028[m bytes
+ .../motion-vox/biblioteca/png/PASTA_MANILA_v1.png  |  Bin [31m0[m -> [32m4615366[m bytes
+ .../motion-vox/biblioteca/png/POST_IT_v1.png       |  Bin [31m0[m -> [32m3269817[m bytes
+ .../motion-vox/biblioteca/png/RESMA_20_v2.png      |  Bin [31m0[m -> [32m3542665[m bytes
+ .../biblioteca/png/RESMA_IMPRESSA_v1.png           |  Bin [31m0[m -> [32m4512188[m bytes
+ .../biblioteca/png/TABELA_IMPRESSA_v1.png          |  Bin [31m0[m -> [32m3002508[m bytes
+ .../motion-vox/biblioteca/png/TIRAS_PAPEL_v1.png   |  Bin [31m0[m -> [32m3947450[m bytes
+ .../skills/motion-vox/exemplo/exemplo_config.py    |   55 [32m+[m
+ .../skills/motion-vox/exemplo/kit_yellow-label.png |  Bin [31m0[m -> [32m3421122[m bytes
+ .../motion-vox/fontes/ArchivoBlack-Regular.ttf     |  Bin [31m0[m -> [32m90988[m bytes
+ .../motion-vox/fontes/ArchivoNarrow[wght].ttf      |  Bin [31m0[m -> [32m93304[m bytes
+ .../Fraunces-Italic[SOFT,WONK,opsz,wght].ttf       |  Bin [31m0[m -> [32m414904[m bytes
+ .../fontes/Fraunces[SOFT,WONK,opsz,wght].ttf       |  Bin [31m0[m -> [32m360440[m bytes
+ .../motion-vox/fontes/IBMPlexMono-Medium.ttf       |  Bin [31m0[m -> [32m136704[m bytes
+ .../skills/motion-vox/fontes/Inter[opsz,wght].ttf  |  Bin [31m0[m -> [32m876576[m bytes
+ .../motion-vox/fontes/LICENSE-PermanentMarker.txt  |  202 [32m++[m
+ .../skills/motion-vox/fontes/OFL-ArchivoBlack.txt  |   93 [32m+[m
+ .../skills/motion-vox/fontes/OFL-ArchivoNarrow.txt |   93 [32m+[m
+ .../skills/motion-vox/fontes/OFL-Fraunces.txt      |   93 [32m+[m
+ .../skills/motion-vox/fontes/OFL-IBMPlexMono.txt   |   93 [32m+[m
+ .../skills/motion-vox/fontes/OFL-Inter.txt         |   93 [32m+[m
+ .../motion-vox/fontes/OFL-PlayfairDisplay.txt      |   93 [32m+[m
+ .../motion-vox/fontes/PermanentMarker-Regular.ttf  |  Bin [31m0[m -> [32m74632[m bytes
+ .../fontes/PlayfairDisplay-Italic[wght].ttf        |  Bin [31m0[m -> [32m278688[m bytes
+ .../edit-labs-ai/skills/motion-vox/lib/ancorar.py  |  190 [32m++[m
+ .../skills/motion-vox/lib/biblioteca.py            |  137 [32m+[m
+ .../skills/motion-vox/lib/broll_no_master.py       |   67 [32m+[m
+ .../skills/motion-vox/lib/broll_revisar.py         |   74 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/lib/captions.py |  369 [32m+++[m
+ .../edit-labs-ai/skills/motion-vox/lib/cenas.py    |  257 [32m++[m
+ .../skills/motion-vox/lib/cenas_plano.py           |  460 [32m+++[m
+ .../skills/motion-vox/lib/checar_asset.py          |   88 [32m+[m
+ .../skills/motion-vox/lib/checar_hold.py           |  108 [32m+[m
+ .../skills/motion-vox/lib/compose_template.py      |  106 [32m+[m
+ .../skills/motion-vox/lib/conferir_emendas.py      |   61 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/lib/crt.py      |  130 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/lib/cutout.py   |  206 [32m++[m
+ .../skills/motion-vox/lib/janelas_legenda.py       |  116 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/lib/kit.py      |  813 [32m+++++[m
+ .../skills/motion-vox/lib/legenda_transcript.py    |   64 [32m+[m
+ .../skills/motion-vox/lib/legibilidade.py          |  171 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/lib/medir.py    |   78 [32m+[m
+ .../skills/motion-vox/lib/night_photo.py           |  116 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/lib/prancha.py  |   94 [32m+[m
+ .../skills/motion-vox/lib/prancha_simples.py       |   26 [32m+[m
+ .../skills/motion-vox/lib/preencher_render.py      |  160 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/lib/preview.py  |   65 [32m+[m
+ .../skills/motion-vox/lib/render_template.py       |  463 [32m+++[m
+ .../edit-labs-ai/skills/motion-vox/lib/sfx.py      |   68 [32m+[m
+ .../skills/motion-vox/lib/transcrever.py           |   58 [32m+[m
+ .../skills/motion-vox/lib/verificar_master.py      |  134 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/lib/voxlab.py   |  865 [32m+++++[m
+ .../motion-vox/lib/words_from_corte_viral.py       |   55 [32m+[m
+ .opencode/edit-labs-ai/skills/motion-vox/py        |    9 [32m+[m
+ .../motion-vox/referencias/REFERENCIAS-VISUAIS.md  |   79 [32m+[m
+ .../skills/motion-vox/referencias/armadilhas.md    |  353 [32m++[m
+ .../motion-vox/referencias/assets-sob-medida.md    |  112 [32m+[m
+ .../skills/motion-vox/referencias/boil.md          |   65 [32m+[m
+ .../motion-vox/referencias/estudos/README.md       |   16 [32m+[m
+ .../referencias/estudos/vox-porsche/ESTUDO.md      |  232 [32m++[m
+ .../skills/motion-vox/referencias/fotos-reais.md   |   83 [32m+[m
+ .../referencias/hierarquia-e-profundidade.md       |  114 [32m+[m
+ .../skills/motion-vox/referencias/identidade.md    |  155 [32m+[m
+ .../skills/motion-vox/referencias/legenda.md       |   86 [32m+[m
+ .../skills/motion-vox/referencias/prompts-asset.md |   77 [32m+[m
+ .../skills/motion-vox/referencias/registros.md     |  129 [32m+[m
+ .../motion-vox/referencias/rubricas-diretor.md     |  130 [32m+[m
+ .../skills/motion-vox/referencias/seedance-2.5.md  |  148 [32m+[m
+ .../skills/motion-vox/referencias/som-local.md     |   99 [32m+[m
+ .../skills/motion-vox/referencias/transicoes.md    |  133 [32m+[m
+ .../skills/motion-vox/requirements.txt             |    6 [32m+[m
+ .../edit-labs-ai/skills/motion-vox/sfx/chalk1.wav  |  Bin [31m0[m -> [32m13484[m bytes
+ .../edit-labs-ai/skills/motion-vox/sfx/chalk2.wav  |  Bin [31m0[m -> [32m11564[m bytes
+ .../edit-labs-ai/skills/motion-vox/sfx/chalk3.wav  |  Bin [31m0[m -> [32m15404[m bytes
+ .../edit-labs-ai/skills/motion-vox/sfx/click1.wav  |  Bin [31m0[m -> [32m4844[m bytes
+ .../edit-labs-ai/skills/motion-vox/sfx/click2.wav  |  Bin [31m0[m -> [32m4364[m bytes
+ .../edit-labs-ai/skills/motion-vox/sfx/click3.wav  |  Bin [31m0[m -> [32m5804[m bytes
+ .../edit-labs-ai/skills/motion-vox/sfx/click4.wav  |  Bin [31m0[m -> [32m4844[m bytes
+ .../edit-labs-ai/skills/motion-vox/verificar.py    |  138 [32m+[m
+ .opencode/edit-labs-ai/skills/time-motion/SKILL.md |  131 [32m+[m
+ .../skills/time-motion/ferramentas/ilhas_fala.py   |   74 [32m+[m
+ .../skills/time-motion/ferramentas/medir_niveis.py |   74 [32m+[m
+ .../skills/time-motion/ferramentas/montar.py       |  357 [32m++[m
+ .../skills/time-motion/ferramentas/tempos.py       |   93 [32m+[m
+ .../skills/time-motion/ferramentas/transcrever.py  |   33 [32m+[m
+ .../skills/time-motion/requirements.txt            |    6 [32m+[m
+ .opencode/opencode.json                            |    6 [32m+[m
+ AGENTS.md                                          |  181 [32m++[m
+ BASE_ARQUIVO404.md                                 |  153 [32m+[m
+ CANAL.md                                           |   53 [32m+[m
+ CREDITOS-E-LICENCAS.md                             |  156 [32m+[m
+ README.md                                          |  213 [32m++[m
+ .../bandeira_sudao_norte/bandeira_sudao_norte.png  |  Bin [31m0[m -> [32m71464[m bytes
+ baixados/bandeira_sudao_norte/fonte.json           |   14 [32m+[m
+ baixados/gebel_elba/fonte.json                     |   14 [32m+[m
+ baixados/gebel_elba/gebel_elba.jpg                 |  Bin [31m0[m -> [32m280502[m bytes
+ baixados/iss_deserto/fonte.json                    |   14 [32m+[m
+ baixados/iss_deserto/iss_deserto.jpg               |  Bin [31m0[m -> [32m972145[m bytes
+ baixados/mapa_250k/fonte.json                      |   14 [32m+[m
+ baixados/mapa_250k/mapa_250k.jpg                   |  Bin [31m0[m -> [32m353412[m bytes
+ baixados/mapa_eua_1962/fonte.json                  |   14 [32m+[m
+ baixados/mapa_eua_1962/mapa_eua_1962.jpg           |  Bin [31m0[m -> [32m211549[m bytes
+ baixados/mapa_halaib/fonte.json                    |   14 [32m+[m
+ baixados/mapa_halaib/mapa_halaib.png               |  Bin [31m0[m -> [32m224410[m bytes
+ baixados/regua_dobravel/fonte.json                 |   14 [32m+[m
+ baixados/regua_dobravel/regua_dobravel.jpg         |  Bin [31m0[m -> [32m345847[m bytes
+ baixados/sat_bir_tawil/fonte.json                  |   14 [32m+[m
+ baixados/sat_bir_tawil/sat_bir_tawil.jpg           |  Bin [31m0[m -> [32m1284973[m bytes
+ baixados/teodolito/fonte.json                      |   14 [32m+[m
+ baixados/teodolito/teodolito.jpg                   |  Bin [31m0[m -> [32m3182334[m bytes
+ baixados/tiara_met/fonte.json                      |   14 [32m+[m
+ baixados/tiara_met/tiara_met.jpg                   |  Bin [31m0[m -> [32m410955[m bytes
+ docs/00-CONTEXTO.md                                |  255 [32m++[m
+ docs/01-REFERENCIAS-E-ESTILO.md                    |  197 [32m++[m
+ docs/02-METODO-VIDEO-MAPA.md                       |  486 [32m+++[m
+ docs/03-AMBIENTE-E-SETUP.md                        |  288 [32m++[m
+ docs/04-ESTRATEGIA-EDITORIAL-E-MAPAS.md            |  318 [32m++[m
+ docs/05-SISTEMA-DE-PAUTAS-PESQUISA-E-TESTES.md     |  225 [32m++[m
+ docs/06-PIPELINE-DE-VIDEO-E-QUALITY-GATES.md       |  231 [32m++[m
+ docs/07-INTEGRACAO-DATAMEET-E-EDITOR.md            |  102 [32m+[m
+ ferramentas/baixar_pecas.py                        |  111 [32m+[m
+ narracoes/bir-tawil-pt-pt-duarte.mp3               |  Bin [31m0[m -> [32m200736[m bytes
+ narracoes/bir-tawil-pt-pt-duarte.vtt               |   32 [32m+[m
+ narracoes/bir-tawil-ptbr-antonio.mp3               |  Bin [31m0[m -> [32m229248[m bytes
+ narracoes/bir-tawil-ptbr-antonio.vtt               |   32 [32m+[m
+ narracoes/bir-tawil-ptbr-francisca.mp3             |  Bin [31m0[m -> [32m199872[m bytes
+ narracoes/bir-tawil-ptbr-francisca.vtt             |   32 [32m+[m
+ narracoes/bir-tawil-texto.txt                      |    1 [32m+[m
+ projetos/README.md                                 |   68 [32m+[m
+ projetos/_modelo/BRIEFING.md                       |   35 [32m+[m
+ projetos/_modelo/CREDITOS.md                       |   41 [32m+[m
+ projetos/_modelo/DADOS.json                        |   14 [32m+[m
+ projetos/_modelo/LEIA.md                           |   45 [32m+[m
+ projetos/_modelo/ROTEIRO.md                        |   32 [32m+[m
+ projetos/_modelo/audio.py                          |  126 [32m+[m
+ projetos/_modelo/eventos.json                      |    1 [32m+[m
+ projetos/_modelo/plano_visual.json                 |   37 [32m+[m
+ projetos/_modelo/render.py                         |   77 [32m+[m
+ projetos/_modelo/validar.py                        |  228 [32m++[m
+ projetos/farroupilha/ANALISE-YOUTUBE.md            |  203 [32m++[m
+ projetos/farroupilha/BRIEFING.md                   |   28 [32m+[m
+ projetos/farroupilha/CREDITOS.md                   |   41 [32m+[m
+ projetos/farroupilha/DADOS.json                    |  241 [32m++[m
+ projetos/farroupilha/STATUS.md                     |   37 [32m+[m
+ projetos/farroupilha/analise/medidas.json          |  580 [32m++++[m
+ projetos/farroupilha/analise/medidas_audio.json    |  231 [32m++[m
+ projetos/farroupilha/analise/medidas_extra.json    |  515 [32m+++[m
+ .../farroupilha/analise/medidas_video_extra.json   |  175 [32m+[m
+ projetos/farroupilha/analise/medir.py              |  289 [32m++[m
+ projetos/farroupilha/analise/medir_audio.py        |  135 [32m+[m
+ projetos/farroupilha/analise/medir_extra.py        |  188 [32m++[m
+ projetos/farroupilha/analise/medir_video_extra.py  |  111 [32m+[m
+ .../farroupilha/analise/quadros/1fps_folha1.jpg    |  Bin [31m0[m -> [32m444905[m bytes
+ .../farroupilha/analise/quadros/1fps_folha2.jpg    |  Bin [31m0[m -> [32m275332[m bytes
+ .../farroupilha/analise/quadros/_crop_borda_rs.jpg |  Bin [31m0[m -> [32m139846[m bytes
+ .../farroupilha/analise/quadros/_crop_legenda.jpg  |  Bin [31m0[m -> [32m90696[m bytes
+ .../analise/quadros/_crop_rs_frame0.jpg            |  Bin [31m0[m -> [32m61447[m bytes
+ .../farroupilha/analise/quadros/_crop_titulo.jpg   |  Bin [31m0[m -> [32m118542[m bytes
+ .../quadros/cmp_crop_22.50_local_vs_publicado.jpg  |  Bin [31m0[m -> [32m84535[m bytes
+ .../analise/quadros/cmp_local_22.50.jpg            |  Bin [31m0[m -> [32m552023[m bytes
+ .../analise/quadros/cmp_publicado_22.50.jpg        |  Bin [31m0[m -> [32m363493[m bytes
+ .../farroupilha/analise/quadros/cta4_folha1.jpg    |  Bin [31m0[m -> [32m279955[m bytes
+ .../farroupilha/analise/quadros/cta4_folha2.jpg    |  Bin [31m0[m -> [32m128891[m bytes
+ projetos/farroupilha/analise/quadros/f_00.00.jpg   |  Bin [31m0[m -> [32m195890[m bytes
+ projetos/farroupilha/analise/quadros/f_00.05.jpg   |  Bin [31m0[m -> [32m256992[m bytes
+ projetos/farroupilha/analise/quadros/f_00.50.jpg   |  Bin [31m0[m -> [32m361547[m bytes
+ projetos/farroupilha/analise/quadros/f_01.50.jpg   |  Bin [31m0[m -> [32m367902[m bytes
+ projetos/farroupilha/analise/quadros/f_03.00.jpg   |  Bin [31m0[m -> [32m311313[m bytes
+ projetos/farroupilha/analise/quadros/f_04.50.jpg   |  Bin [31m0[m -> [32m321951[m bytes
+ projetos/farroupilha/analise/quadros/f_06.00.jpg   |  Bin [31m0[m -> [32m334760[m bytes
+ projetos/farroupilha/analise/quadros/f_07.50.jpg   |  Bin [31m0[m -> [32m283186[m bytes
+ projetos/farroupilha/analise/quadros/f_08.40.jpg   |  Bin [31m0[m -> [32m35327[m bytes
+ projetos/farroupilha/analise/quadros/f_09.30.jpg   |  Bin [31m0[m -> [32m291272[m bytes
+ projetos/farroupilha/analise/quadros/f_09.50.jpg   |  Bin [31m0[m -> [32m212858[m bytes
+ projetos/farroupilha/analise/quadros/f_11.50.jpg   |  Bin [31m0[m -> [32m327823[m bytes
+ projetos/farroupilha/analise/quadros/f_13.00.jpg   |  Bin [31m0[m -> [32m326501[m bytes
+ projetos/farroupilha/analise/quadros/f_14.50.jpg   |  Bin [31m0[m -> [32m246553[m bytes
+ projetos/farroupilha/analise/quadros/f_16.00.jpg   |  Bin [31m0[m -> [32m232502[m bytes
+ projetos/farroupilha/analise/quadros/f_18.50.jpg   |  Bin [31m0[m -> [32m232992[m bytes
+ projetos/farroupilha/analise/quadros/f_20.00.jpg   |  Bin [31m0[m -> [32m342386[m bytes
+ projetos/farroupilha/analise/quadros/f_21.50.jpg   |  Bin [31m0[m -> [32m323515[m bytes
+ projetos/farroupilha/analise/quadros/f_21.80.jpg   |  Bin [31m0[m -> [32m267607[m bytes
+ projetos/farroupilha/analise/quadros/f_23.50.jpg   |  Bin [31m0[m -> [32m287509[m bytes
+ projetos/farroupilha/analise/quadros/f_25.00.jpg   |  Bin [31m0[m -> [32m285647[m bytes
+ projetos/farroupilha/analise/quadros/f_26.50.jpg   |  Bin [31m0[m -> [32m275502[m bytes
+ projetos/farroupilha/analise/quadros/f_27.60.jpg   |  Bin [31m0[m -> [32m234551[m bytes
+ projetos/farroupilha/analise/quadros/f_28.00.jpg   |  Bin [31m0[m -> [32m248017[m bytes
+ projetos/farroupilha/analise/quadros/f_29.50.jpg   |  Bin [31m0[m -> [32m264256[m bytes
+ projetos/farroupilha/analise/quadros/f_30.50.jpg   |  Bin [31m0[m -> [32m352727[m bytes
+ projetos/farroupilha/analise/quadros/f_30.90.jpg   |  Bin [31m0[m -> [32m280542[m bytes
+ projetos/farroupilha/analise/quadros/f_32.50.jpg   |  Bin [31m0[m -> [32m231254[m bytes
+ projetos/farroupilha/analise/quadros/f_34.00.jpg   |  Bin [31m0[m -> [32m257203[m bytes
+ projetos/farroupilha/analise/quadros/f_35.60.jpg   |  Bin [31m0[m -> [32m290491[m bytes
+ projetos/farroupilha/analise/quadros/f_36.00.jpg   |  Bin [31m0[m -> [32m204280[m bytes
+ projetos/farroupilha/analise/quadros/f_37.50.jpg   |  Bin [31m0[m -> [32m259491[m bytes
+ projetos/farroupilha/analise/quadros/f_38.80.jpg   |  Bin [31m0[m -> [32m246384[m bytes
+ projetos/farroupilha/analise/quadros/f_38.90.jpg   |  Bin [31m0[m -> [32m247526[m bytes
+ projetos/farroupilha/analise/quadros/f_40.00.jpg   |  Bin [31m0[m -> [32m247843[m bytes
+ projetos/farroupilha/analise/quadros/f_41.30.jpg   |  Bin [31m0[m -> [32m293635[m bytes
+ projetos/farroupilha/analise/quadros/f_41.50.jpg   |  Bin [31m0[m -> [32m323379[m bytes
+ projetos/farroupilha/analise/quadros/f_43.00.jpg   |  Bin [31m0[m -> [32m46519[m bytes
+ projetos/farroupilha/analise/quadros/f_44.50.jpg   |  Bin [31m0[m -> [32m297679[m bytes
+ projetos/farroupilha/analise/quadros/f_46.00.jpg   |  Bin [31m0[m -> [32m322035[m bytes
+ projetos/farroupilha/analise/quadros/f_48.50.jpg   |  Bin [31m0[m -> [32m316990[m bytes
+ .../farroupilha/analise/quadros/gancho4_folha1.jpg |  Bin [31m0[m -> [32m336652[m bytes
+ .../analise/quadros/inicio10_folha1.jpg            |  Bin [31m0[m -> [32m164258[m bytes
+ .../farroupilha/analise/quadros/thumb_youtube.jpg  |  Bin [31m0[m -> [32m78733[m bytes
+ .../baixados/bandeira_juliana/bandeira_juliana.jpg |  Bin [31m0[m -> [32m2469[m bytes
+ .../baixados/bandeira_juliana/fonte.json           |    7 [32m+[m
+ .../baixados/bandeira_rs/bandeira_rs.jpg           |  Bin [31m0[m -> [32m214909[m bytes
+ .../farroupilha/baixados/bandeira_rs/fonte.json    |    9 [32m+[m
+ projetos/farroupilha/baixados/bento/bento.jpg      |  Bin [31m0[m -> [32m545786[m bytes
+ projetos/farroupilha/baixados/bento/fonte.json     |    9 [32m+[m
+ .../farroupilha/baixados/cavalaria/cavalaria.jpg   |  Bin [31m0[m -> [32m568444[m bytes
+ projetos/farroupilha/baixados/cavalaria/fonte.json |    7 [32m+[m
+ projetos/farroupilha/baixados/charque/charque.jpg  |  Bin [31m0[m -> [32m487175[m bytes
+ projetos/farroupilha/baixados/charque/fonte.json   |    9 [32m+[m
+ projetos/farroupilha/baixados/garibaldi/fonte.json |    9 [32m+[m
+ .../farroupilha/baixados/garibaldi/garibaldi.jpg   |  Bin [31m0[m -> [32m924513[m bytes
+ projetos/farroupilha/baixados/laguna/fonte.json    |    7 [32m+[m
+ projetos/farroupilha/baixados/laguna/laguna.jpg    |  Bin [31m0[m -> [32m135653[m bytes
+ projetos/farroupilha/baixados/piratini/fonte.json  |    7 [32m+[m
+ .../farroupilha/baixados/piratini/piratini.jpg     |  Bin [31m0[m -> [32m230482[m bytes
+ projetos/farroupilha/ferramentas/audio.py          |  136 [32m+[m
+ projetos/farroupilha/ferramentas/baixar_imgs.py    |   41 [32m+[m
+ projetos/farroupilha/ferramentas/baixar_imgs2.py   |   42 [32m+[m
+ projetos/farroupilha/ferramentas/buscar.py         |   33 [32m+[m
+ projetos/farroupilha/ferramentas/creditos.py       |   29 [32m+[m
+ projetos/farroupilha/ferramentas/gen_voz.py        |   42 [32m+[m
+ projetos/farroupilha/ferramentas/render.py         |  444 [32m+++[m
+ projetos/farroupilha/ferramentas/render2.py        |  726 [32m+++++[m
+ projetos/farroupilha/narracoes/palavras.json       |    1 [32m+[m
+ projetos/farroupilha/roteiro.md                    |   72 [32m+[m
+ projetos/farroupilha/som/eventos.json              |    1 [32m+[m
+ projetos/farroupilha/validar.py                    |  214 [32m++[m
+ .../youtube/published/APLICAR-NO-STUDIO.md         |   55 [32m+[m
+ .../published/comentario-fixado-corrigido.txt      |    1 [32m+[m
+ .../youtube/published/descricao-corrigida.txt      |   37 [32m+[m
+ .../youtube/published/farroupilha.pt-BR.srt        |   86 [32m+[m
+ .../farroupilha/youtube/published/tags-studio.txt  |    1 [32m+[m
+ .../farroupilha/youtube/published/video.info.json  |    1 [32m+[m
+ projetos/farroupilha/youtube/published/video.mp4   |  Bin [31m0[m -> [32m8762473[m bytes
+ .../youtube/published/video.pt-orig.vtt            |  144 [32m+[m
+ .../farroupilha/youtube/published/video.pt.vtt     |  144 [32m+[m
+ projetos/farroupilha/youtube/published/video.webp  |  Bin [31m0[m -> [32m28664[m bytes
+ projetos/zerao/CREDITOS.md                         |   18 [32m+[m
+ projetos/zerao/CREDITOS_EN.md                      |   17 [32m+[m
+ projetos/zerao/DADOS.md                            |   16 [32m+[m
+ projetos/zerao/auditoria/README.md                 |   71 [32m+[m
+ projetos/zerao/auditoria/auditoria-plano.json      |  177 [32m+[m
+ projetos/zerao/auditoria/auditoria-plano.md        |   52 [32m+[m
+ projetos/zerao/auditoria/auditoria-proposta.json   |   40 [32m+[m
+ projetos/zerao/auditoria/auditoria-proposta.md     |   32 [32m+[m
+ projetos/zerao/auditoria/auditoria-video.json      |  112 [32m+[m
+ projetos/zerao/auditoria/auditoria-video.md        |   42 [32m+[m
+ projetos/zerao/auditoria/folha_trechos.jpg         |  Bin [31m0[m -> [32m105751[m bytes
+ projetos/zerao/auditoria/plano_visual_atual.json   |   99 [32m+[m
+ .../zerao/auditoria/plano_visual_proposto.json     |  118 [32m+[m
+ projetos/zerao/baixados/aerea/fonte.json           |    8 [32m+[m
+ projetos/zerao/baixados/aerea/img.jpg              |  Bin [31m0[m -> [32m619823[m bytes
+ projetos/zerao/baixados/revital/fonte.json         |    8 [32m+[m
+ projetos/zerao/baixados/revital/img.jpg            |  Bin [31m0[m -> [32m248142[m bytes
+ projetos/zerao/baixados/zerao2014/fonte.json       |    8 [32m+[m
+ projetos/zerao/baixados/zerao2014/img.jpg          |  Bin [31m0[m -> [32m517372[m bytes
+ projetos/zerao/baixados/zerao2025/fonte.json       |    8 [32m+[m
+ projetos/zerao/baixados/zerao2025/img.jpg          |  Bin [31m0[m -> [32m2931729[m bytes
+ projetos/zerao/entrega/folha.jpg                   |  Bin [31m0[m -> [32m91015[m bytes
+ projetos/zerao/entrega/folha_en.jpg                |  Bin [31m0[m -> [32m93786[m bytes
+ projetos/zerao/ferramentas/audio.py                |  136 [32m+[m
+ projetos/zerao/ferramentas/audio_en.py             |  136 [32m+[m
+ projetos/zerao/ferramentas/baixar.py               |   36 [32m+[m
+ projetos/zerao/ferramentas/buscar.py               |   25 [32m+[m
+ projetos/zerao/ferramentas/diag_mem.py             |   22 [32m+[m
+ projetos/zerao/ferramentas/gen_voz.py              |   36 [32m+[m
+ projetos/zerao/ferramentas/gen_voz_en.py           |   33 [32m+[m
+ projetos/zerao/ferramentas/gerar_en.py             |   48 [32m+[m
+ projetos/zerao/ferramentas/render.py               |  375 [32m+++[m
+ projetos/zerao/ferramentas/render_blocos.ps1       |   25 [32m+[m
+ projetos/zerao/ferramentas/render_en.py            |  369 [32m+++[m
+ projetos/zerao/ferramentas/render_jpgs.ps1         |   26 [32m+[m
+ projetos/zerao/ferramentas/render_jpgs_en.ps1      |   26 [32m+[m
+ projetos/zerao/ferramentas/tpl_render.py           |  728 [32m+++++[m
+ projetos/zerao/narracoes/fala.txt                  |    1 [32m+[m
+ projetos/zerao/narracoes/palavras.json             |    1 [32m+[m
+ projetos/zerao/narracoes_en/fala.txt               |    1 [32m+[m
+ projetos/zerao/narracoes_en/palavras.json          |    1 [32m+[m
+ projetos/zerao/narracoes_en/voz.mp3                |  Bin [31m0[m -> [32m183744[m bytes
+ projetos/zerao/previa_fotos.jpg                    |  Bin [31m0[m -> [32m99032[m bytes
+ projetos/zerao/som/eventos.json                    |    1 [32m+[m
+ projetos/zerao/som_en/eventos.json                 |    1 [32m+[m
+ projetos/zerao/som_en/mix.wav                      |  Bin [31m0[m -> [32m2955342[m bytes
+ projetos/zerao/som_en/pre.wav                      |  Bin [31m0[m -> [32m2955308[m bytes
+ projetos/zerao/som_en/voz_n.wav                    |  Bin [31m0[m -> [32m2939982[m bytes
+ recursos/fontes/Anton-OFL.txt                      |   93 [32m+[m
+ recursos/fontes/Anton-Regular.ttf                  |  Bin [31m0[m -> [32m170812[m bytes
+ recursos/fontes/BebasNeue-OFL.txt                  |   93 [32m+[m
+ recursos/fontes/BebasNeue-Regular.ttf              |  Bin [31m0[m -> [32m61400[m bytes
+ recursos/fontes/Inter-OFL.txt                      |   93 [32m+[m
+ recursos/fontes/Inter-variable.ttf                 |  Bin [31m0[m -> [32m876576[m bytes
+ recursos/fontes/Montserrat-Italic-variable.ttf     |  Bin [31m0[m -> [32m762376[m bytes
+ recursos/fontes/Montserrat-OFL.txt                 |   93 [32m+[m
+ recursos/fontes/Montserrat-variable.ttf            |  Bin [31m0[m -> [32m744936[m bytes
+ recursos/fontes/Oswald-OFL.txt                     |   93 [32m+[m
+ recursos/fontes/Oswald-variable.ttf                |  Bin [31m0[m -> [32m172088[m bytes
+ recursos/kit-mapa/LEIA.md                          |  115 [32m+[m
+ recursos/kit-mapa/baixar_dados.py                  |  103 [32m+[m
+ recursos/kit-mapa/dados/brasil_ufs.geojson         |    1 [32m+[m
+ recursos/kit-mapa/dados/fontes.json                |   14 [32m+[m
+ recursos/kit-mapa/dados/paises_50m.geojson         |    1 [32m+[m
+ recursos/kit-mapa/exemplos/demo_sulamerica.png     |  Bin [31m0[m -> [32m1637397[m bytes
+ recursos/kit-mapa/integracao_datameet.py           |   85 [32m+[m
+ recursos/kit-mapa/licencas_datasets.json           |   25 [32m+[m
+ recursos/kit-mapa/mapa_kit.py                      |  474 [32m+++[m
+ recursos/kit-mapa/requirements.txt                 |   11 [32m+[m
+ recursos/mapa-vivo/LEIA.md                         |  273 [32m++[m
+ recursos/mapa-vivo/auditar.py                      |  107 [32m+[m
+ recursos/mapa-vivo/exemplo.py                      |  174 [32m+[m
+ recursos/mapa-vivo/exemplo_plano.json              |  100 [32m+[m
+ recursos/mapa-vivo/exemplos/demo_efeitos.jpg       |  Bin [31m0[m -> [32m305433[m bytes
+ recursos/mapa-vivo/exemplos/demo_quadro.jpg        |  Bin [31m0[m -> [32m229008[m bytes
+ recursos/mapa-vivo/mapa_vivo/__init__.py           |   29 [32m+[m
+ recursos/mapa-vivo/mapa_vivo/efeitos.py            |  880 [32m+++++[m
+ recursos/mapa-vivo/mapa_vivo/palavras.py           |   36 [32m+[m
+ recursos/mapa-vivo/mapa_vivo/regras.py             |  669 [32m++++[m
+ recursos/mapa-vivo/mapa_vivo/video.py              |  260 [32m++[m
+ recursos/mapa-vivo/palavras.py                     |   88 [32m+[m
+ recursos/mapa-vivo/testes.py                       |  236 [32m++[m
+ recursos/mapa-vivo/validar_ancoras.py              |   43 [32m+[m
+ recursos/template-short/LEIAME.md                  |   39 [32m+[m
+ recursos/template-short/ferramentas/audio.py       |  136 [32m+[m
+ recursos/template-short/ferramentas/render.py      |  723 [32m+++++[m
+ referencias/01 - Burros (Professor Bigodao).mp4    |  Bin [31m0[m -> [32m9813455[m bytes
+ ...ao Existe - Transnistria (Codigo Fronteira).mp4 |  Bin [31m0[m -> [32m63686537[m bytes
+ ...Brasil saisse navegando (Por Tras da Coisa).mp4 |  Bin [31m0[m -> [32m27723900[m bytes
+ ... Expanded Over Time (Austro-Canadian_Editz).mp4 |  Bin [31m0[m -> [32m11648401[m bytes
+ referencias/legendas/KTKCcaVKNYI.pt-BR.vtt         |  107 [32m+[m
+ referencias/legendas/KTKCcaVKNYI.pt-orig.vtt       |  200 [32m++[m
+ referencias/legendas/KTKCcaVKNYI.pt.vtt            |  200 [32m++[m
+ .../youtube/outro-mapa/2EcywthNRsE/2EcywthNRsE.mp4 |  Bin [31m0[m -> [32m54433786[m bytes
+ .../outro-mapa/2EcywthNRsE/2EcywthNRsE.pt-PT.vtt   |  312 [32m++[m
+ .../outro-mapa/2EcywthNRsE/2EcywthNRsE.pt-orig.vtt |  312 [32m++[m
+ .../outro-mapa/2EcywthNRsE/2EcywthNRsE.pt.vtt      |  312 [32m++[m
+ .../youtube/outro-mapa/2EcywthNRsE/frames/last.jpg |  Bin [31m0[m -> [32m297437[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t000.jpg |  Bin [31m0[m -> [32m315236[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t001.jpg |  Bin [31m0[m -> [32m401894[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t002.jpg |  Bin [31m0[m -> [32m404026[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t003.jpg |  Bin [31m0[m -> [32m407512[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t004.jpg |  Bin [31m0[m -> [32m384689[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t005.jpg |  Bin [31m0[m -> [32m348006[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t006.jpg |  Bin [31m0[m -> [32m294129[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t007.jpg |  Bin [31m0[m -> [32m323664[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t008.jpg |  Bin [31m0[m -> [32m325823[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t009.jpg |  Bin [31m0[m -> [32m342175[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t010.jpg |  Bin [31m0[m -> [32m336636[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t011.jpg |  Bin [31m0[m -> [32m284689[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t012.jpg |  Bin [31m0[m -> [32m355302[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t013.jpg |  Bin [31m0[m -> [32m375427[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t014.jpg |  Bin [31m0[m -> [32m277820[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t015.jpg |  Bin [31m0[m -> [32m285412[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t016.jpg |  Bin [31m0[m -> [32m317423[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t017.jpg |  Bin [31m0[m -> [32m322673[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t018.jpg |  Bin [31m0[m -> [32m223396[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t019.jpg |  Bin [31m0[m -> [32m412153[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t020.jpg |  Bin [31m0[m -> [32m435518[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t021.jpg |  Bin [31m0[m -> [32m438727[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t022.jpg |  Bin [31m0[m -> [32m393482[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t023.jpg |  Bin [31m0[m -> [32m425278[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t024.jpg |  Bin [31m0[m -> [32m424077[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t025.jpg |  Bin [31m0[m -> [32m412771[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t026.jpg |  Bin [31m0[m -> [32m406987[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t027.jpg |  Bin [31m0[m -> [32m436453[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t028.jpg |  Bin [31m0[m -> [32m432463[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t029.jpg |  Bin [31m0[m -> [32m443268[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t030.jpg |  Bin [31m0[m -> [32m444228[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t031.jpg |  Bin [31m0[m -> [32m388040[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t032.jpg |  Bin [31m0[m -> [32m373343[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t033.jpg |  Bin [31m0[m -> [32m363232[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t034.jpg |  Bin [31m0[m -> [32m382573[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t035.jpg |  Bin [31m0[m -> [32m375733[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t036.jpg |  Bin [31m0[m -> [32m389930[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t037.jpg |  Bin [31m0[m -> [32m393633[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t038.jpg |  Bin [31m0[m -> [32m340994[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t039.jpg |  Bin [31m0[m -> [32m343805[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t040.jpg |  Bin [31m0[m -> [32m348283[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t041.jpg |  Bin [31m0[m -> [32m334210[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t042.jpg |  Bin [31m0[m -> [32m333170[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t043.jpg |  Bin [31m0[m -> [32m334899[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t044.jpg |  Bin [31m0[m -> [32m332977[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t045.jpg |  Bin [31m0[m -> [32m352854[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t046.jpg |  Bin [31m0[m -> [32m346427[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t047.jpg |  Bin [31m0[m -> [32m302507[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t048.jpg |  Bin [31m0[m -> [32m308493[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t049.jpg |  Bin [31m0[m -> [32m316299[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t050.jpg |  Bin [31m0[m -> [32m335282[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t051.jpg |  Bin [31m0[m -> [32m330336[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t052.jpg |  Bin [31m0[m -> [32m279919[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t053.jpg |  Bin [31m0[m -> [32m283936[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t054.jpg |  Bin [31m0[m -> [32m302038[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t055.jpg |  Bin [31m0[m -> [32m281054[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t056.jpg |  Bin [31m0[m -> [32m275065[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t057.jpg |  Bin [31m0[m -> [32m275566[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t058.jpg |  Bin [31m0[m -> [32m281156[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t059.jpg |  Bin [31m0[m -> [32m298440[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t060.jpg |  Bin [31m0[m -> [32m295847[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t061.jpg |  Bin [31m0[m -> [32m284462[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t062.jpg |  Bin [31m0[m -> [32m279823[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t063.jpg |  Bin [31m0[m -> [32m287813[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t064.jpg |  Bin [31m0[m -> [32m203527[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t065.jpg |  Bin [31m0[m -> [32m290879[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t066.jpg |  Bin [31m0[m -> [32m292536[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t067.jpg |  Bin [31m0[m -> [32m296268[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t068.jpg |  Bin [31m0[m -> [32m316173[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t069.jpg |  Bin [31m0[m -> [32m203612[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t070.jpg |  Bin [31m0[m -> [32m301067[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t071.jpg |  Bin [31m0[m -> [32m300810[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t072.jpg |  Bin [31m0[m -> [32m298556[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t073.jpg |  Bin [31m0[m -> [32m236820[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t074.jpg |  Bin [31m0[m -> [32m237097[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t075.jpg |  Bin [31m0[m -> [32m249854[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t076.jpg |  Bin [31m0[m -> [32m234176[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t077.jpg |  Bin [31m0[m -> [32m223786[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t078.jpg |  Bin [31m0[m -> [32m239208[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t079.jpg |  Bin [31m0[m -> [32m314618[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t080.jpg |  Bin [31m0[m -> [32m351998[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t081.jpg |  Bin [31m0[m -> [32m347572[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t082.jpg |  Bin [31m0[m -> [32m360235[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t083.jpg |  Bin [31m0[m -> [32m336954[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t084.jpg |  Bin [31m0[m -> [32m354639[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t085.jpg |  Bin [31m0[m -> [32m345736[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/frames/t086.jpg |  Bin [31m0[m -> [32m335084[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/info.err        |    0
+ .../youtube/outro-mapa/2EcywthNRsE/info.json       |  Bin [31m0[m -> [32m1333020[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/sheet_01.jpg    |  Bin [31m0[m -> [32m709046[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/sheet_02.jpg    |  Bin [31m0[m -> [32m694306[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/sheet_03.jpg    |  Bin [31m0[m -> [32m777377[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/sheet_04.jpg    |  Bin [31m0[m -> [32m728061[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/sheet_05.jpg    |  Bin [31m0[m -> [32m652296[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/sheet_06.jpg    |  Bin [31m0[m -> [32m592354[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/sheet_07.jpg    |  Bin [31m0[m -> [32m638317[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/sheet_08.jpg    |  Bin [31m0[m -> [32m220631[m bytes
+ .../youtube/outro-mapa/2EcywthNRsE/transcricao.txt |   40 [32m+[m
+ .../youtube/outro-mapa/9w-Stz0gyyI/9w-Stz0gyyI.mp4 |  Bin [31m0[m -> [32m25613133[m bytes
+ .../outro-mapa/9w-Stz0gyyI/9w-Stz0gyyI.pt-BR.vtt   |   58 [32m+[m
+ .../outro-mapa/9w-Stz0gyyI/9w-Stz0gyyI.pt-orig.vtt |  144 [32m+[m
+ .../outro-mapa/9w-Stz0gyyI/9w-Stz0gyyI.pt.vtt      |  144 [32m+[m
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/last.jpg |  Bin [31m0[m -> [32m297711[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t000.jpg |  Bin [31m0[m -> [32m410132[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t001.jpg |  Bin [31m0[m -> [32m357156[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t002.jpg |  Bin [31m0[m -> [32m312990[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t003.jpg |  Bin [31m0[m -> [32m305838[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t004.jpg |  Bin [31m0[m -> [32m314280[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t005.jpg |  Bin [31m0[m -> [32m345631[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t006.jpg |  Bin [31m0[m -> [32m300117[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t007.jpg |  Bin [31m0[m -> [32m307310[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t008.jpg |  Bin [31m0[m -> [32m325265[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t009.jpg |  Bin [31m0[m -> [32m329285[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t010.jpg |  Bin [31m0[m -> [32m318814[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t011.jpg |  Bin [31m0[m -> [32m350136[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t012.jpg |  Bin [31m0[m -> [32m347847[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t013.jpg |  Bin [31m0[m -> [32m362737[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t014.jpg |  Bin [31m0[m -> [32m452038[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t015.jpg |  Bin [31m0[m -> [32m476812[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t016.jpg |  Bin [31m0[m -> [32m451731[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t017.jpg |  Bin [31m0[m -> [32m416346[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t018.jpg |  Bin [31m0[m -> [32m389579[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t019.jpg |  Bin [31m0[m -> [32m377152[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t020.jpg |  Bin [31m0[m -> [32m365382[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t021.jpg |  Bin [31m0[m -> [32m364694[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t022.jpg |  Bin [31m0[m -> [32m335279[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t023.jpg |  Bin [31m0[m -> [32m335220[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t024.jpg |  Bin [31m0[m -> [32m359528[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t025.jpg |  Bin [31m0[m -> [32m506467[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t026.jpg |  Bin [31m0[m -> [32m517941[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t027.jpg |  Bin [31m0[m -> [32m545870[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t028.jpg |  Bin [31m0[m -> [32m533467[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t029.jpg |  Bin [31m0[m -> [32m457492[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t030.jpg |  Bin [31m0[m -> [32m518031[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t031.jpg |  Bin [31m0[m -> [32m543309[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t032.jpg |  Bin [31m0[m -> [32m543485[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t033.jpg |  Bin [31m0[m -> [32m414801[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t034.jpg |  Bin [31m0[m -> [32m304132[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t035.jpg |  Bin [31m0[m -> [32m285985[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t036.jpg |  Bin [31m0[m -> [32m351326[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t037.jpg |  Bin [31m0[m -> [32m353630[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t038.jpg |  Bin [31m0[m -> [32m348987[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t039.jpg |  Bin [31m0[m -> [32m281385[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t040.jpg |  Bin [31m0[m -> [32m248909[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t041.jpg |  Bin [31m0[m -> [32m268581[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t042.jpg |  Bin [31m0[m -> [32m200870[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t043.jpg |  Bin [31m0[m -> [32m280873[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t044.jpg |  Bin [31m0[m -> [32m295584[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t045.jpg |  Bin [31m0[m -> [32m297690[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/frames/t046.jpg |  Bin [31m0[m -> [32m297392[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/info.err        |    0
+ .../youtube/outro-mapa/9w-Stz0gyyI/info.json       |  Bin [31m0[m -> [32m1338034[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/sheet_01.jpg    |  Bin [31m0[m -> [32m480635[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/sheet_02.jpg    |  Bin [31m0[m -> [32m585086[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/sheet_03.jpg    |  Bin [31m0[m -> [32m698533[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/sheet_04.jpg    |  Bin [31m0[m -> [32m437260[m bytes
+ .../youtube/outro-mapa/9w-Stz0gyyI/transcricao.txt |   16 [32m+[m
+ referencias/youtube/outro-mapa/ANALISE.md          |  356 [32m++[m
+ .../youtube/outro-mapa/I1Ut4DOyVmk/I1Ut4DOyVmk.mp4 |  Bin [31m0[m -> [32m8657244[m bytes
+ ...le #trend #geografia [I1Ut4DOyVmk].pt-orig.vtt" |   96 [32m+[m
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/last.jpg |  Bin [31m0[m -> [32m132753[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t000.jpg |  Bin [31m0[m -> [32m396239[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t001.jpg |  Bin [31m0[m -> [32m495959[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t002.jpg |  Bin [31m0[m -> [32m353356[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t003.jpg |  Bin [31m0[m -> [32m317523[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t004.jpg |  Bin [31m0[m -> [32m245724[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t005.jpg |  Bin [31m0[m -> [32m169256[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t006.jpg |  Bin [31m0[m -> [32m255359[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t007.jpg |  Bin [31m0[m -> [32m538981[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t008.jpg |  Bin [31m0[m -> [32m510954[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t009.jpg |  Bin [31m0[m -> [32m490679[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t010.jpg |  Bin [31m0[m -> [32m277307[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t011.jpg |  Bin [31m0[m -> [32m318162[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t012.jpg |  Bin [31m0[m -> [32m561376[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t013.jpg |  Bin [31m0[m -> [32m330678[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t014.jpg |  Bin [31m0[m -> [32m247279[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t015.jpg |  Bin [31m0[m -> [32m184195[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t016.jpg |  Bin [31m0[m -> [32m161469[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t017.jpg |  Bin [31m0[m -> [32m459413[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t018.jpg |  Bin [31m0[m -> [32m335141[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t019.jpg |  Bin [31m0[m -> [32m253711[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t020.jpg |  Bin [31m0[m -> [32m678394[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t021.jpg |  Bin [31m0[m -> [32m489423[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t022.jpg |  Bin [31m0[m -> [32m158741[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t023.jpg |  Bin [31m0[m -> [32m172211[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t024.jpg |  Bin [31m0[m -> [32m133833[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t025.jpg |  Bin [31m0[m -> [32m128447[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t026.jpg |  Bin [31m0[m -> [32m127445[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t027.jpg |  Bin [31m0[m -> [32m129264[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/frames/t028.jpg |  Bin [31m0[m -> [32m132837[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/info.err        |    0
+ .../youtube/outro-mapa/I1Ut4DOyVmk/info.json       |  Bin [31m0[m -> [32m3577780[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/sheet_01.jpg    |  Bin [31m0[m -> [32m796567[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/sheet_02.jpg    |  Bin [31m0[m -> [32m719103[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/sheet_03.jpg    |  Bin [31m0[m -> [32m178042[m bytes
+ .../youtube/outro-mapa/I1Ut4DOyVmk/transcricao.txt |   12 [32m+[m
+ referencias/youtube/outro-mapa/IDEIAS.md           |  109 [32m+[m
+ .../youtube/outro-mapa/VRgWXeYjcT4/VRgWXeYjcT4.mp4 |  Bin [31m0[m -> [32m1977222[m bytes
+ .../outro-mapa/VRgWXeYjcT4/VRgWXeYjcT4.pt-orig.vtt |  112 [32m+[m
+ .../outro-mapa/VRgWXeYjcT4/VRgWXeYjcT4.pt.vtt      |  112 [32m+[m
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/last.jpg |  Bin [31m0[m -> [32m17619[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t000.jpg |  Bin [31m0[m -> [32m176387[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t001.jpg |  Bin [31m0[m -> [32m171290[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t002.jpg |  Bin [31m0[m -> [32m189716[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t003.jpg |  Bin [31m0[m -> [32m179673[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t004.jpg |  Bin [31m0[m -> [32m156031[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t005.jpg |  Bin [31m0[m -> [32m156858[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t006.jpg |  Bin [31m0[m -> [32m156094[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t007.jpg |  Bin [31m0[m -> [32m162240[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t008.jpg |  Bin [31m0[m -> [32m161077[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t009.jpg |  Bin [31m0[m -> [32m153583[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t010.jpg |  Bin [31m0[m -> [32m181314[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t011.jpg |  Bin [31m0[m -> [32m185261[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t012.jpg |  Bin [31m0[m -> [32m186465[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t013.jpg |  Bin [31m0[m -> [32m133838[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t014.jpg |  Bin [31m0[m -> [32m133249[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t015.jpg |  Bin [31m0[m -> [32m137644[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t016.jpg |  Bin [31m0[m -> [32m133917[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t017.jpg |  Bin [31m0[m -> [32m146634[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t018.jpg |  Bin [31m0[m -> [32m146724[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t019.jpg |  Bin [31m0[m -> [32m146613[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t020.jpg |  Bin [31m0[m -> [32m153015[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t021.jpg |  Bin [31m0[m -> [32m157194[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t022.jpg |  Bin [31m0[m -> [32m162054[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t023.jpg |  Bin [31m0[m -> [32m162252[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t024.jpg |  Bin [31m0[m -> [32m162478[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t025.jpg |  Bin [31m0[m -> [32m161312[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t026.jpg |  Bin [31m0[m -> [32m138873[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t027.jpg |  Bin [31m0[m -> [32m138724[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t028.jpg |  Bin [31m0[m -> [32m142294[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t029.jpg |  Bin [31m0[m -> [32m142210[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t030.jpg |  Bin [31m0[m -> [32m128922[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t031.jpg |  Bin [31m0[m -> [32m134527[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t032.jpg |  Bin [31m0[m -> [32m134559[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t033.jpg |  Bin [31m0[m -> [32m128682[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t034.jpg |  Bin [31m0[m -> [32m130297[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t035.jpg |  Bin [31m0[m -> [32m134810[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t036.jpg |  Bin [31m0[m -> [32m127912[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t037.jpg |  Bin [31m0[m -> [32m137160[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t038.jpg |  Bin [31m0[m -> [32m137063[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/frames/t039.jpg |  Bin [31m0[m -> [32m127063[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/info.err        |    0
+ .../youtube/outro-mapa/VRgWXeYjcT4/info.json       |  Bin [31m0[m -> [32m1313876[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/sheet_01.jpg    |  Bin [31m0[m -> [32m842060[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/sheet_02.jpg    |  Bin [31m0[m -> [32m719067[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/sheet_03.jpg    |  Bin [31m0[m -> [32m648819[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/sheet_04.jpg    |  Bin [31m0[m -> [32m231757[m bytes
+ .../youtube/outro-mapa/VRgWXeYjcT4/transcricao.txt |   14 [32m+[m
+ .../youtube/outro-mapa/_analise/extrair_quadros.py |  122 [32m+[m
+ scripts/instalar_kit_mapa.ps1                      |  105 [32m+[m
+ scripts/verificar_ambiente.ps1                     |  115 [32m+[m
+ time/REGUA_REFERENCIA.md                           |   90 [32m+[m
+ time/ref_quadros/01_folha1.jpg                     |  Bin [31m0[m -> [32m436695[m bytes
+ time/ref_quadros/01_folha2.jpg                     |  Bin [31m0[m -> [32m431517[m bytes
+ time/ref_quadros/01_folha3.jpg                     |  Bin [31m0[m -> [32m249156[m bytes
+ time/ref_quadros/01_gancho_folha1.jpg              |  Bin [31m0[m -> [32m205185[m bytes
+ time/ref_quadros/02_folha1.jpg                     |  Bin [31m0[m -> [32m742184[m bytes
+ time/ref_quadros/02_folha2.jpg                     |  Bin [31m0[m -> [32m573072[m bytes
+ time/ref_quadros/02_folha3.jpg                     |  Bin [31m0[m -> [32m661462[m bytes
+ time/ref_quadros/02_folha4.jpg                     |  Bin [31m0[m -> [32m664419[m bytes
+ time/ref_quadros/02_folha5.jpg                     |  Bin [31m0[m -> [32m49765[m bytes
+ time/ref_quadros/02_gancho_folha1.jpg              |  Bin [31m0[m -> [32m362833[m bytes
+ time/ref_quadros/02_onset_folha1.jpg               |  Bin [31m0[m -> [32m293894[m bytes
+ time/ref_quadros/03_folha1.jpg                     |  Bin [31m0[m -> [32m646114[m bytes
+ time/ref_quadros/03_folha2.jpg                     |  Bin [31m0[m -> [32m568530[m bytes
+ time/ref_quadros/03_gancho_folha1.jpg              |  Bin [31m0[m -> [32m282259[m bytes
+ time/ref_quadros/03_onset_folha1.jpg               |  Bin [31m0[m -> [32m352519[m bytes
+ time/ref_quadros/04_folha1.jpg                     |  Bin [31m0[m -> [32m555078[m bytes
+ time/ref_quadros/04_folha2.jpg                     |  Bin [31m0[m -> [32m113871[m bytes
+ time/ref_quadros/04_gancho_folha1.jpg              |  Bin [31m0[m -> [32m221835[m bytes
+ time/ref_quadros/cor_texto.json                    |  282 [32m++[m
+ time/ref_quadros/cortes.json                       |   72 [32m+[m
+ time/ref_quadros/movimento.json                    |  533 [32m+++[m
+ time/ref_quadros/onset.json                        |    1 [32m+[m
+ time/ref_scripts/alturas.py                        |   58 [32m+[m
+ time/ref_scripts/cor_texto.py                      |   92 [32m+[m
+ time/ref_scripts/fine.py                           |   10 [32m+[m
+ time/ref_scripts/folhas.py                         |   89 [32m+[m
+ time/ref_scripts/medir.py                          |  161 [32m+[m
+ time/ref_scripts/movimento.py                      |   64 [32m+[m
+ time/ref_scripts/onset.py                          |   57 [32m+[m
+ time/ref_scripts/ritmo.py                          |   31 [32m+[m
+ 1147 files changed, 95367 insertions(+)

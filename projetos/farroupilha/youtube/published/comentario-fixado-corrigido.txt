@@ -1,0 +1,1 @@
+Correção de mapa: na versão publicada, o marcador de Seival ficou deslocado para o norte. Seival fica na região de Candiota (RS). A coordenada de referência foi corrigida no material de revisão; ela identifica a localidade, não o ponto exato comprovado da batalha. Obrigado a quem apontou!

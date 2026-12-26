@@ -1,0 +1,32 @@
+# Normaliza fins de linha. O plugin Edit Labs AI exige LF nos lancadores bash (bin/*) e CRLF nos .cmd.
+* text=auto
+
+*.sh text eol=lf
+*.bash text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.geojson text eol=lf
+*.vtt text eol=lf
+*.srt text eol=lf
+*.ass text eol=lf
+*.txt text eol=lf
+
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binarios
+*.mp4 binary
+*.m4a binary
+*.mp3 binary
+*.wav binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.gif binary
+*.zip binary
+*.onnx binary
+*.ttf binary
+*.otf binary

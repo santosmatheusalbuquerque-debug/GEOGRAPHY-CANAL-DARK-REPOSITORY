@@ -1,0 +1,580 @@
+{
+  "arquivos": {
+    "publicado": {
+      "streams": [
+        {
+          "codec_name": "av1",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30/1",
+          "bit_rate": "1299319",
+          "nb_frames": "1466"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "bit_rate": "128025",
+          "nb_frames": "2107"
+        }
+      ],
+      "format": {
+        "duration": "48.924444",
+        "size": "8762473",
+        "bit_rate": "1432817"
+      }
+    },
+    "local": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30/1",
+          "bit_rate": "12063275",
+          "nb_frames": "1465"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "bit_rate": "192087",
+          "nb_frames": "2292"
+        }
+      ],
+      "format": {
+        "duration": "48.859000",
+        "size": "74864500",
+        "bit_rate": "12258048"
+      }
+    }
+  },
+  "duracao_publicada": 48.924444,
+  "folhas": {
+    "1fps": [
+      "1fps_folha1.jpg",
+      "1fps_folha2.jpg"
+    ],
+    "gancho_4fps": [
+      "gancho4_folha1.jpg"
+    ],
+    "inicio_10fps": [
+      "inicio10_folha1.jpg"
+    ],
+    "cta_4fps": [
+      "cta4_folha1.jpg",
+      "cta4_folha2.jpg"
+    ]
+  },
+  "quadros_inteiros": [
+    "f_00.00.jpg",
+    "f_00.05.jpg",
+    "f_00.50.jpg",
+    "f_01.50.jpg",
+    "f_03.00.jpg",
+    "f_04.50.jpg",
+    "f_06.00.jpg",
+    "f_07.50.jpg",
+    "f_08.40.jpg",
+    "f_09.50.jpg",
+    "f_11.50.jpg",
+    "f_13.00.jpg",
+    "f_14.50.jpg",
+    "f_16.00.jpg",
+    "f_18.50.jpg",
+    "f_20.00.jpg",
+    "f_21.50.jpg",
+    "f_23.50.jpg",
+    "f_25.00.jpg",
+    "f_26.50.jpg",
+    "f_28.00.jpg",
+    "f_29.50.jpg",
+    "f_30.50.jpg",
+    "f_32.50.jpg",
+    "f_34.00.jpg",
+    "f_36.00.jpg",
+    "f_37.50.jpg",
+    "f_38.80.jpg",
+    "f_40.00.jpg",
+    "f_41.50.jpg",
+    "f_43.00.jpg",
+    "f_44.50.jpg",
+    "f_46.00.jpg",
+    "f_48.50.jpg"
+  ],
+  "cenas_histerese": [],
+  "movimento": {
+    "fps": 30.0,
+    "n_quadros": 1466,
+    "diff_mediana": 0.72,
+    "diff_p90": 2.13,
+    "diff_max": 21.04,
+    "frac_parado": 0.03,
+    "frac_mudou": 0.59,
+    "picos": [
+      [
+        8.0,
+        10.4
+      ],
+      [
+        8.167,
+        18.1
+      ],
+      [
+        8.333,
+        18.1
+      ],
+      [
+        8.5,
+        17.9
+      ],
+      [
+        8.667,
+        17.7
+      ],
+      [
+        42.467,
+        18.1
+      ],
+      [
+        42.633,
+        17.1
+      ],
+      [
+        42.8,
+        17.0
+      ],
+      [
+        42.967,
+        18.6
+      ],
+      [
+        43.133,
+        17.3
+      ]
+    ],
+    "energia_por_s": [
+      1.29,
+      0.89,
+      0.71,
+      0.98,
+      0.85,
+      1.15,
+      1.24,
+      0.95,
+      14.23,
+      0.7,
+      0.88,
+      0.76,
+      0.5,
+      1.41,
+      1.23,
+      1.59,
+      0.98,
+      1.76,
+      1.72,
+      0.59,
+      0.48,
+      0.93,
+      0.47,
+      0.62,
+      0.36,
+      1.0,
+      1.7,
+      0.84,
+      0.98,
+      0.82,
+      0.99,
+      0.79,
+      1.5,
+      0.56,
+      1.24,
+      1.3,
+      0.83,
+      0.52,
+      0.68,
+      0.64,
+      0.94,
+      1.23,
+      8.66,
+      6.84,
+      0.79,
+      0.4,
+      0.35,
+      0.32,
+      0.2
+    ]
+  },
+  "cor_luz": {
+    "brilho_medio": 47.6,
+    "brilho_dp": 21.5,
+    "saturacao_media": 130.4,
+    "massa_escura_pct": 84.8,
+    "paleta_kmeans": [
+      {
+        "hex": "#151d11",
+        "pct": 41.7
+      },
+      {
+        "hex": "#0a101c",
+        "pct": 39.8
+      },
+      {
+        "hex": "#4d3128",
+        "pct": 7.5
+      },
+      {
+        "hex": "#9b731a",
+        "pct": 4.9
+      },
+      {
+        "hex": "#c2c0bd",
+        "pct": 3.6
+      },
+      {
+        "hex": "#77706b",
+        "pct": 2.4
+      }
+    ]
+  },
+  "onset": {
+    "frames": [
+      {
+        "t": 0.0,
+        "topo_pct": 0.45,
+        "topo_px": 208,
+        "frame_mean": 21.5
+      },
+      {
+        "t": 0.033,
+        "topo_pct": 0.45,
+        "topo_px": 211,
+        "frame_mean": 23.4
+      },
+      {
+        "t": 0.067,
+        "topo_pct": 0.46,
+        "topo_px": 212,
+        "frame_mean": 25.9
+      },
+      {
+        "t": 0.1,
+        "topo_pct": 9.75,
+        "topo_px": 4527,
+        "frame_mean": 28.3
+      },
+      {
+        "t": 0.133,
+        "topo_pct": 11.79,
+        "topo_px": 5476,
+        "frame_mean": 30.0
+      },
+      {
+        "t": 0.167,
+        "topo_pct": 12.0,
+        "topo_px": 5571,
+        "frame_mean": 30.5
+      },
+      {
+        "t": 0.2,
+        "topo_pct": 12.36,
+        "topo_px": 5740,
+        "frame_mean": 30.7
+      },
+      {
+        "t": 0.233,
+        "topo_pct": 12.38,
+        "topo_px": 5750,
+        "frame_mean": 30.6
+      },
+      {
+        "t": 0.267,
+        "topo_pct": 12.61,
+        "topo_px": 5854,
+        "frame_mean": 30.7
+      },
+      {
+        "t": 0.3,
+        "topo_pct": 12.7,
+        "topo_px": 5897,
+        "frame_mean": 30.8
+      },
+      {
+        "t": 0.333,
+        "topo_pct": 12.7,
+        "topo_px": 5897,
+        "frame_mean": 30.8
+      },
+      {
+        "t": 0.367,
+        "topo_pct": 12.7,
+        "topo_px": 5898,
+        "frame_mean": 30.9
+      },
+      {
+        "t": 0.4,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 30.9
+      },
+      {
+        "t": 0.433,
+        "topo_pct": 12.7,
+        "topo_px": 5898,
+        "frame_mean": 31.0
+      },
+      {
+        "t": 0.467,
+        "topo_pct": 12.7,
+        "topo_px": 5898,
+        "frame_mean": 30.9
+      },
+      {
+        "t": 0.5,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.1
+      },
+      {
+        "t": 0.533,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.0
+      },
+      {
+        "t": 0.567,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.1
+      },
+      {
+        "t": 0.6,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.1
+      },
+      {
+        "t": 0.633,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.0
+      },
+      {
+        "t": 0.667,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.0
+      },
+      {
+        "t": 0.7,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.1
+      },
+      {
+        "t": 0.733,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.0
+      },
+      {
+        "t": 0.767,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 30.8
+      },
+      {
+        "t": 0.8,
+        "topo_pct": 12.7,
+        "topo_px": 5900,
+        "frame_mean": 30.8
+      },
+      {
+        "t": 0.833,
+        "topo_pct": 12.7,
+        "topo_px": 5897,
+        "frame_mean": 30.8
+      },
+      {
+        "t": 0.867,
+        "topo_pct": 12.7,
+        "topo_px": 5896,
+        "frame_mean": 31.0
+      },
+      {
+        "t": 0.9,
+        "topo_pct": 12.71,
+        "topo_px": 5901,
+        "frame_mean": 31.1
+      },
+      {
+        "t": 0.933,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 31.9
+      },
+      {
+        "t": 0.967,
+        "topo_pct": 12.7,
+        "topo_px": 5899,
+        "frame_mean": 32.9
+      }
+    ],
+    "primeiro_evento_grafico": {
+      "t": 0.0,
+      "topo_pct": 0.45,
+      "topo_px": 208,
+      "frame_mean": 21.5
+    }
+  },
+  "psnr_local_vs_publicado": [
+    {
+      "t": 2.0,
+      "psnr_global": 34.4,
+      "psnr_crop_mapa": 33.29
+    },
+    {
+      "t": 6.0,
+      "psnr_global": 36.11,
+      "psnr_crop_mapa": 34.78
+    },
+    {
+      "t": 11.5,
+      "psnr_global": 35.8,
+      "psnr_crop_mapa": 36.59
+    },
+    {
+      "t": 16.0,
+      "psnr_global": 35.83,
+      "psnr_crop_mapa": 36.61
+    },
+    {
+      "t": 22.5,
+      "psnr_global": 35.84,
+      "psnr_crop_mapa": 40.33
+    },
+    {
+      "t": 29.0,
+      "psnr_global": 36.09,
+      "psnr_crop_mapa": 36.43
+    },
+    {
+      "t": 34.0,
+      "psnr_global": 37.06,
+      "psnr_crop_mapa": 39.2
+    },
+    {
+      "t": 39.0,
+      "psnr_global": 34.98,
+      "psnr_crop_mapa": 38.44
+    },
+    {
+      "t": 41.5,
+      "psnr_global": 36.88,
+      "psnr_crop_mapa": 39.11
+    },
+    {
+      "t": 46.0,
+      "psnr_global": 34.76,
+      "psnr_crop_mapa": 32.78
+    }
+  ],
+  "fala": {
+    "n_palavras": 128,
+    "inicio_s": 0.096,
+    "fim_s": 47.859,
+    "palavras_por_s": 2.68,
+    "palavras_por_min": 161,
+    "gaps_gt_0_3s": [
+      {
+        "depois_de": "país",
+        "gap": 0.795
+      },
+      {
+        "depois_de": "Brasil",
+        "gap": 0.798
+      },
+      {
+        "depois_de": "Grande",
+        "gap": 0.799
+      },
+      {
+        "depois_de": "Alegre",
+        "gap": 0.798
+      },
+      {
+        "depois_de": "Império",
+        "gap": 0.313
+      },
+      {
+        "depois_de": "Rio-Grandense",
+        "gap": 0.799
+      },
+      {
+        "depois_de": "meses",
+        "gap": 0.799
+      },
+      {
+        "depois_de": "dividida",
+        "gap": 0.799
+      },
+      {
+        "depois_de": "cento",
+        "gap": 0.799
+      },
+      {
+        "depois_de": "República",
+        "gap": 0.799
+      }
+    ],
+    "maior_gap": 0.799,
+    "primeiras_palavras": [
+      {
+        "w": "Sabia",
+        "t0": 0.096,
+        "t1": 0.617
+      },
+      {
+        "w": "que",
+        "t0": 0.629,
+        "t1": 0.744
+      },
+      {
+        "w": "o",
+        "t0": 0.756,
+        "t1": 0.814
+      },
+      {
+        "w": "Rio",
+        "t0": 0.825,
+        "t1": 1.011
+      },
+      {
+        "w": "Grande",
+        "t0": 1.022,
+        "t1": 1.381
+      },
+      {
+        "w": "do",
+        "t0": 1.393,
+        "t1": 1.485
+      },
+      {
+        "w": "Sul",
+        "t0": 1.497,
+        "t1": 1.717
+      },
+      {
+        "w": "quase",
+        "t0": 1.728,
+        "t1": 2.052
+      }
+    ]
+  }
+}

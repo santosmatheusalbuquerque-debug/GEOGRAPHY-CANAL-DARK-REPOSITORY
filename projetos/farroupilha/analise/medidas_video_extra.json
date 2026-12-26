@@ -1,0 +1,175 @@
+{
+  "cenas_score_0.10": [
+    [
+      8.47,
+      0.116
+    ],
+    [
+      42.47,
+      0.157
+    ],
+    [
+      42.9,
+      0.114
+    ]
+  ],
+  "cor": {
+    "brilho_medio": 47.1,
+    "brilho_dp": 20.6,
+    "saturacao_media": 54.6,
+    "massa_escura_pct": 84.6,
+    "paleta_kmeans": [
+      {
+        "hex": "#111c15",
+        "pct": 43.5
+      },
+      {
+        "hex": "#1b0f08",
+        "pct": 41.9
+      },
+      {
+        "hex": "#214467",
+        "pct": 9.4
+      },
+      {
+        "hex": "#787e87",
+        "pct": 2.1
+      },
+      {
+        "hex": "#229bd9",
+        "pct": 1.7
+      },
+      {
+        "hex": "#ced2d9",
+        "pct": 1.4
+      }
+    ],
+    "brilho_por_s": [
+      40.4,
+      48.5,
+      49.0,
+      41.6,
+      35.2,
+      35.5,
+      35.8,
+      36.5,
+      124.4,
+      38.5,
+      49.1,
+      51.5,
+      51.2,
+      46.4,
+      43.2,
+      46.1,
+      47.8,
+      48.0,
+      43.0,
+      49.1,
+      49.0,
+      41.9,
+      42.2,
+      46.9,
+      46.6,
+      43.3,
+      41.5,
+      44.6,
+      49.4,
+      53.8,
+      48.9,
+      48.5,
+      40.6,
+      37.8,
+      40.4,
+      38.7,
+      40.5,
+      41.3,
+      42.6,
+      44.6,
+      46.2,
+      51.5,
+      124.3,
+      47.3,
+      37.4,
+      38.4,
+      38.9,
+      38.9,
+      38.9
+    ]
+  },
+  "onset": {
+    "primeiro_titulo": 0.1,
+    "primeiro_grafismo_qualquer": 0.0,
+    "serie": [
+      [
+        0.0,
+        0.45
+      ],
+      [
+        0.033,
+        0.45
+      ],
+      [
+        0.067,
+        0.46
+      ],
+      [
+        0.1,
+        9.64
+      ],
+      [
+        0.133,
+        11.77
+      ],
+      [
+        0.167,
+        11.97
+      ],
+      [
+        0.2,
+        12.29
+      ],
+      [
+        0.233,
+        12.35
+      ],
+      [
+        0.267,
+        12.47
+      ],
+      [
+        0.3,
+        12.58
+      ],
+      [
+        0.333,
+        12.58
+      ],
+      [
+        0.367,
+        12.59
+      ],
+      [
+        0.4,
+        12.58
+      ],
+      [
+        0.433,
+        12.59
+      ],
+      [
+        0.467,
+        12.59
+      ],
+      [
+        0.5,
+        12.58
+      ]
+    ]
+  },
+  "vtt_youtube": {
+    "n_cues": 35,
+    "primeiro": "00:00:00.280 --> 00:00:02.110 align:start position:0%",
+    "ultimo": "00:00:45.800 --> 00:00:49.960 align:start position:0%",
+    "texto": "Sabia<00:00:00.680><c> que</c><00:00:00.799><c> o</c><00:00:00.919><c> Rio</c><00:00:01.160><c> Grande</c><00:00:01.439><c> do</c><00:00:01.599><c> Sul</c><00:00:01.839><c> quase</c> Sabia que o Rio Grande do Sul quase Sabia que o Rio Grande do Sul quase virou<00:00:02.399><c> um</c><00:00:02.520><c> país?</c><00:00:03.800><c> Durante</c><00:00:04.200><c> quase</c><00:00:04.560><c> 10</c><00:00:04.839><c> anos,</c> virou um país? Durante quase 10 anos, virou um país? Durante quase 10 anos, existia<00:00:05.839><c> uma</c><00:00:06.040><c> República</c><00:00:06.480><c> que</c><00:00:06.640><c> queria</c><00:00:06.919><c> deixar</c> existia uma República que queria deixar existia uma República que queria deixar o<00:00:07.319><c> Brasil.</c><00:00:08.519><c> Em</c><00:00:08.679><c> 1835,</c> o Brasil. Em 1835, o Brasil. Em 1835, os<00:00:10.639><c> impostos</c><00:00:11.080><c> sobre</c><00:00:11.240><c> o</c><00:00:11.360><c> Shark</c><00:00:11.679><c> esgotaram</c><00:00:12.120><c> o</c> os impostos sobre o Shark esgotaram o os impostos sobre o Shark esgotaram o Rio<00:00:12.480><c> Grande.</c><00:00:13.759><c> Setembro,</c><00:00:14.519><c> os</c><00:00:14.719><c> farroupilhas</c> Rio Grande. Setembro, os farroupilhas Rio Grande. Setembro, os farroupilhas tomam<00:00:15.679><c> Porto</c><00:00:15.960><c> Alegre.</c><00:00:17.160><c> Em</c><00:00:17.320><c> 1836,</c> tomam Porto Alegre. Em 1836, tomam Porto Alegre. Em 1836, no<00:00:19.080><c> Ceival,</c><00:00:19.760><c> vencem</c><00:00:20.119><c> o</c><00:00:20.279><c> império</c><00:00:20.880><c> e</c><00:00:21.119><c> Bento</c> no Ceival, vencem o império e Bento no Ceival, vencem o império e Bento Gonçalves<00:00:22.000><c> é</c><00:00:22.119><c> aclamado</c><00:00:22.680><c> presidente</c><00:00:23.080><c> da</c> Gonçalves é aclamado presidente da Gonçalves é aclamado presidente da República<00:00:23.840><c> Riograndense.</c> República Riograndense. República Riograndense. Em<00:00:25.560><c> 1839,</c> Em 1839, Em 1839, chegam<00:00:27.519><c> a</c><00:00:27.679><c> Santa</c><00:00:27.920><c> Catarina,</c><00:00:28.679><c> a</c><00:00:28.880><c> República</c> chegam a Santa Catarina, a República chegam a Santa Catarina, a República Juliana,<00:00:29.960><c> que</c><00:00:30.160><c> dura</c><00:00:30.560><c> 4</c><00:00:30.840><c> meses.</c><00:00:32.119><c> Guerra</c><00:00:32.480><c> longa,</c> Juliana, que dura 4 meses. Guerra longa, Juliana, que dura 4 meses. Guerra longa, república<00:00:33.600><c> dividida.</c><00:00:34.960><c> Em</c><00:00:35.120><c> 1845,</c> república dividida. Em 1845, república dividida. Em 1845, em<00:00:37.040><c> Ponche</c><00:00:37.399><c> Verde,</c><00:00:37.879><c> a</c><00:00:38.040><c> paz,</c><00:00:38.680><c> anistia</c><00:00:39.320><c> e</c><00:00:39.480><c> o</c> em Ponche Verde, a paz, anistia e o em Ponche Verde, a paz, anistia e o Shark<00:00:39.960><c> de</c><00:00:40.079><c> Fora</c><00:00:40.360><c> passa</c><00:00:40.600><c> a</c><00:00:40.680><c> pagar</c><00:00:41.079><c> 25%.</c> Shark de Fora passa a pagar 25%. Shark de Fora passa a pagar 25%. Você<00:00:43.200><c> teria</c><00:00:43.520><c> ficado</c><00:00:43.879><c> com</c><00:00:44.079><c> a</c><00:00:44.239><c> República?</c><00:00:45.520><c> Curte</c> Você teria ficado com a República? Curte Você teria ficado com a República? Curte e<00:00:45.920><c> acompanha</c><00:00:46.360><c> o</c><00:00:46.480><c> arquivo</c><00:00:46.960><c> 404.</c>"
+  }
+}

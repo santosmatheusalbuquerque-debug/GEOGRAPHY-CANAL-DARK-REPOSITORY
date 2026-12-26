@@ -1,0 +1,118 @@
+{
+  "titulo": "Zerão v2 — PROPOSTA de plano visual aprovado no Mapa Vivo (32,2 s, tempos reais da narração)",
+  "duracao": 32.2,
+  "promessa": "É possível jogar futebol em dois hemisférios ao mesmo tempo?",
+  "payoff": {
+    "t": 18.0,
+    "texto": "No mesmo gramado, cada metade do campo cai em um hemisfério (Hemisfério Norte / Hemisfério Sul)."
+  },
+  "meta": {
+    "aviso": "PROPOSTA para uma v2. NÃO é um vídeo entregue nem renderizado. Tempos alinhados às palavras de narracoes/palavras.json; exige canvas/linguagens ainda não implementados no render atual (globo, coropleta, relevo, grade hex) e os efeitos de recursos/mapa-vivo.",
+    "como_usar": "Só copie para projetos/zerao/plano_visual.json quando o render realmente desenhar estes beats; o render.py do projeto exige um plano aprovado antes de gerar qualquer vídeo."
+  },
+  "beats": [
+    {
+      "id": "b01_gancho_brasil",
+      "t0": 0.0, "t1": 2.1,
+      "base": "brasil_politico", "linguagem": "atlas_politico", "forma": "hexagono", "paleta": "noite",
+      "interacoes": ["contorno_animado", "mascara_forma", "texto_escala", "destaque_regiao"],
+      "nota": "Fala: 'Imagine jogar futebol...' — Brasil político em hexágono noturno; pergunta no frame 0; Amapá já piscando como anomalia."
+    },
+    {
+      "id": "b02_globo_dois_hemisferios",
+      "t0": 2.1, "t1": 4.3,
+      "base": "globo_terra", "linguagem": "globo", "forma": "circulo", "paleta": "gelo",
+      "interacoes": ["globo_girando", "contorno_animado", "destaque_regiao", "tooltip"],
+      "nota": "Fala: '...em dois hemisférios ao mesmo tempo!' — globo gira e para com a Linha do Equador na horizontal; Norte e Sul acendem."
+    },
+    {
+      "id": "b03_campo_impossivel",
+      "t0": 4.3, "t1": 6.25,
+      "base": "campo_linha", "linguagem": "campo_desenhado", "forma": "papel", "paleta": "padrao",
+      "interacoes": ["spotlight", "contorno_animado", "tooltip", "texto_escala"],
+      "nota": "Fala: 'Parece impossível?' — campo de futebol desenhado em recorte de papel; spotlight no círculo central, pergunta na tela."
+    },
+    {
+      "id": "b04_brasil_acontece",
+      "t0": 6.25, "t1": 8.8,
+      "base": "brasil_coropleta", "linguagem": "coropleta", "forma": "losango", "paleta": "ambar",
+      "interacoes": ["destaque_regiao", "coropleta", "contorno_animado", "transicao_mascara"],
+      "nota": "Fala: 'Mas isso acontece no Brasil.' — coropleta em losango âmbar; Amapá em destaque com transição por máscara."
+    },
+    {
+      "id": "b05_amapa_satelite",
+      "t0": 8.8, "t1": 10.5,
+      "base": "amapa_satelite", "linguagem": "satelite", "forma": "escudo", "paleta": "ciano",
+      "interacoes": ["destaque_regiao", "contorno_animado", "slider", "tooltip"],
+      "nota": "Fala: 'Em Macapá, no Amapá,' — satélite recortado em escudo ciano; slider satélite × contorno do estado; tooltip MACAPÁ."
+    },
+    {
+      "id": "b06_zerao_satelite",
+      "t0": 10.5, "t1": 12.64,
+      "base": "zerao_satelite", "linguagem": "satelite", "forma": "circulo", "paleta": "gelo",
+      "interacoes": ["contorno_animado", "radar", "slider", "tooltip"],
+      "nota": "Fala: 'existe o estádio Zerão.' — satélite do estádio em círculo gelo (look diferente do escudo ciano anterior); radar no gramado e slider de zoom."
+    },
+    {
+      "id": "b07_campo_linha_equador",
+      "t0": 12.64, "t1": 16.53,
+      "base": "campo_linha", "linguagem": "campo_desenhado", "forma": "faixa", "paleta": "verde",
+      "interacoes": ["contorno_animado", "spotlight", "ripple", "slider", "carimbo"],
+      "nota": "Fala: 'A Linha do Equador passa exatamente pelo meio do gramado!' — 2ª volta do campo, agora em faixa verde; a linha se desenha pelo meio-campo, slider de antes/depois e carimbo."
+    },
+    {
+      "id": "b08_campo_dois_lados",
+      "t0": 16.53, "t1": 19.93,
+      "base": "campo_dois_hemisferios", "linguagem": "campo_desenhado", "forma": "portal", "paleta": "noite",
+      "interacoes": ["carimbo", "spotlight", "slider", "contorno_animado", "texto_escala"],
+      "nota": "Fala: 'Isso significa que uma metade do campo fica no Hemisfério Norte...' — canvas novo: metade norte e metade sul pintadas; carimbos METADE NORTE/METADE SUL; payoff em 18,0 s."
+    },
+    {
+      "id": "b09_globo_confirma",
+      "t0": 19.93, "t1": 22.09,
+      "base": "globo_terra", "linguagem": "globo", "forma": "elipse", "paleta": "noite",
+      "interacoes": ["globo_girando", "destaque_regiao", "contorno_animado", "tooltip"],
+      "nota": "Fala: '...e a outra no Hemisfério Sul.' — 2ª e última volta do globo, em elipse noturna (forma e paleta diferentes de b02); os dois hemisférios lado a lado."
+    },
+    {
+      "id": "b10_relevo_1990",
+      "t0": 22.09, "t1": 25.0,
+      "base": "amapa_relevo", "linguagem": "relevo", "forma": "faixa", "paleta": "ambar",
+      "interacoes": ["pan", "contorno_animado", "carimbo", "setas_fluxo", "texto_escala"],
+      "nota": "Fala: 'O estádio foi inaugurado em mil novecentos e noventa' — relevo âmbar em faixa; pan lateral até a linha do tempo com 1990."
+    },
+    {
+      "id": "b11_grade_apelido",
+      "t0": 25.0, "t1": 28.1,
+      "base": "amapa_grade_hex", "linguagem": "grade_hex", "forma": "hexagono", "paleta": "carmim",
+      "interacoes": ["destaque_regiao", "slider", "contorno_animado", "tooltip", "transicao_mascara"],
+      "nota": "Fala: '...e ganhou esse apelido justamente por sua localização.' — grade hexagonal carmim; slider de latitude até 0°; carimbo APELIDO: ZERÃO."
+    },
+    {
+      "id": "b12_cta_campo",
+      "t0": 28.1, "t1": 32.2,
+      "base": "campo_linha", "linguagem": "campo_desenhado", "forma": "retangulo", "paleta": "noite",
+      "interacoes": ["botao_ab", "ripple", "slider", "contorno_animado", "texto_escala"],
+      "nota": "Fala: 'Agora me conta: em qual hemisfério você faria seu gol?' — 3ª volta do campo como callback final (callback=true), em retângulo noturno; botões NORTE/SUL alternam e disparam ripple.",
+      "callback": true
+    }
+  ],
+  "ganchos": [
+    {"t": 0.0, "tipo": "pergunta", "texto": "Dá para jogar futebol em dois hemisférios ao mesmo tempo?"},
+    {"t": 2.1, "tipo": "contraste", "texto": "Globo cortado pela Linha do Equador: Norte de um lado, Sul do outro."},
+    {"t": 4.3, "tipo": "pergunta", "texto": "Parece impossível?"},
+    {"t": 6.25, "tipo": "revelacao", "texto": "Mas isso acontece no Brasil — Amapá em destaque."},
+    {"t": 8.8, "tipo": "anomalia_visual", "texto": "Macapá, no Amapá: o ponto exato onde a linha invisível cruza o mapa."},
+    {"t": 10.5, "tipo": "revelacao", "texto": "Existe o Estádio Zerão — imagem de satélite com radar no gramado."},
+    {"t": 12.64, "tipo": "pattern_interrupt", "texto": "A linha que corta o gramado não é pintura: é a Linha do Equador."},
+    {"t": 14.9, "tipo": "comparacao", "texto": "Antes/depois no slider: a linha atravessa exatamente o meio-campo."},
+    {"t": 16.53, "tipo": "contraste", "texto": "Metade no Hemisfério Norte, metade no Hemisfério Sul."},
+    {"t": 18.0, "tipo": "payoff", "texto": "No mesmo campo, cada metade cai em um hemisfério."},
+    {"t": 19.93, "tipo": "revelacao", "texto": "A outra metade fica no Hemisfério Sul — o globo confirma."},
+    {"t": 22.09, "tipo": "numero", "texto": "Inaugurado em 1990."},
+    {"t": 24.0, "tipo": "pattern_interrupt", "texto": "Mas o nome Zerão também entrega a pista: zero grau de latitude."},
+    {"t": 25.0, "tipo": "virada", "texto": "ZERÃO: o apelido vem de zero grau de latitude — da própria localização."},
+    {"t": 27.2, "tipo": "callback", "texto": "Voltamos ao gramado: agora escolha o hemisfério do seu gol."},
+    {"t": 28.1, "tipo": "cta", "texto": "Em qual hemisfério você faria seu gol: NORTE ou SUL? Comenta aqui embaixo."}
+  ]
+}

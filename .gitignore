@@ -1,0 +1,46 @@
+# ----------------------------------------------------------------------------- Python / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Cache de tiles do kit de mapas (reproduzivel: o kit baixa de novo sob demanda)
+recursos/kit-mapa/dados/tiles_cache/
+
+# Duplicatas temporarias de downloads das referencias (os arquivos finais estao em referencias/01..04)
+referencias/_intermediarios/
+
+# ----------------------------------------------------------------------------- ferramentas locais (pesadas; como reinstalar: docs/03-AMBIENTE-E-SETUP.md)
+ferramentas/.venv/
+ferramentas/bin/
+_removidos/
+
+# ----------------------------------------------------------------------------- artefatos de render (reproduziveis: rode render.py/audio.py de novo)
+projetos/*/previa/
+projetos/*/previa2/
+projetos/*/entrega/*.mp4
+projetos/*/som/*.wav
+projetos/*/narracoes/*.mp3
+
+# ----------------------------------------------------------------------------- segredos / credenciais
+.env
+.env.*
+!.env.example
+cookies.txt
+*.cookies
+*.key
+*.pem
+
+# ----------------------------------------------------------------------------- sistema / editores / logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+*.log
+*.tmp
+*.part

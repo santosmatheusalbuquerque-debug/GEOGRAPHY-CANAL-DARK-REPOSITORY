@@ -1,0 +1,72 @@
+{
+  "01": {
+    "arquivo": "01 - Burros (Professor Bigodao).mp4",
+    "duracao": 78.16,
+    "cortes_0.30": [],
+    "cortes_histerese": []
+  },
+  "02": {
+    "arquivo": "02 - O Pais Que Nao Existe - Transnistria (Codigo Fronteira).mp4",
+    "duracao": 121.74,
+    "cortes_0.30": [],
+    "cortes_histerese": []
+  },
+  "03": {
+    "arquivo": "03 - E se o Brasil saisse navegando (Por Tras da Coisa).mp4",
+    "duracao": 59.79,
+    "cortes_0.30": [
+      4.3,
+      10.667,
+      12.6,
+      14.334,
+      16.7,
+      18.1,
+      36.667,
+      40.6,
+      43.3,
+      45.633,
+      47.7,
+      50.733,
+      52.5,
+      54.8,
+      57.4
+    ],
+    "cortes_histerese": [
+      4.3,
+      6.7,
+      10.667,
+      12.6,
+      14.334,
+      16.7,
+      18.1,
+      20.833,
+      26.6,
+      36.667,
+      40.6,
+      43.3,
+      45.633,
+      47.7,
+      50.733,
+      52.5,
+      54.8,
+      57.4
+    ]
+  },
+  "04": {
+    "arquivo": "04 - Countries that Expanded Over Time (Austro-Canadian_Editz).mp4",
+    "duracao": 18.34,
+    "cortes_0.30": [
+      11.75,
+      14.117,
+      16.45
+    ],
+    "cortes_histerese": [
+      2.367,
+      8.25,
+      9.417,
+      11.75,
+      14.117,
+      16.45
+    ]
+  }
+}

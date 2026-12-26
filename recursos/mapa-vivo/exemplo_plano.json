@@ -1,0 +1,100 @@
+{
+  "titulo": "Zerão v2 — exemplo de plano visual que passa no Mapa Vivo (32 s)",
+  "duracao": 32.0,
+  "promessa": "É possível jogar futebol nos dois hemisférios ao mesmo tempo?",
+  "payoff": {
+    "t": 17.6,
+    "texto": "No globo, a Linha do Equador corta o gramado: metade do campo fica no Hemisfério Norte, metade no Sul."
+  },
+  "meta": {
+    "aviso": "EXEMPLO DIDÁTICO de linha do tempo aprovada. Não é um vídeo entregue; serve de régua para projetos novos."
+  },
+  "beats": [
+    {
+      "id": "b01_gancho",
+      "t0": 0.0, "t1": 3.2,
+      "base": "brasil_politico", "linguagem": "atlas_politico", "forma": "hexagono", "paleta": "noite",
+      "interacoes": ["contorno_animado", "mascara_forma", "radar", "texto_escala"],
+      "nota": "Brasil em hexágono noturno; pergunta no frame 0; alvo pulsando em Macapá"
+    },
+    {
+      "id": "b02_amapa_satelite",
+      "t0": 3.2, "t1": 6.0,
+      "base": "amapa_satelite", "linguagem": "satelite", "forma": "escudo", "paleta": "ciano",
+      "interacoes": ["destaque_regiao", "contorno_animado", "tooltip"],
+      "nota": "Amapá em escudo ciano, recorte de satélite; contorno do estado se desenha"
+    },
+    {
+      "id": "b03_macapa_hex",
+      "t0": 6.0, "t1": 9.2,
+      "base": "macapa_hex", "linguagem": "grade_hex", "forma": "hexagono", "paleta": "ciano",
+      "interacoes": ["slider", "camada_alternavel", "tooltip", "transicao_mascara"],
+      "nota": "Grade hexagonal de Macapá com slider antes/depois e troca de camada"
+    },
+    {
+      "id": "b04_zerao_satelite",
+      "t0": 9.2, "t1": 12.2,
+      "base": "zerao_satelite", "linguagem": "satelite", "forma": "circulo", "paleta": "gelo",
+      "interacoes": ["contorno_animado", "radar", "slider", "tooltip"],
+      "nota": "Estádio Zerão em satélite dentro de um círculo; slider de zoom/recorte e rota"
+    },
+    {
+      "id": "b05_campo_equador",
+      "t0": 12.2, "t1": 15.6,
+      "base": "campo_linha", "linguagem": "campo_desenhado", "forma": "papel", "paleta": "padrao",
+      "interacoes": ["contorno_animado", "spotlight", "ripple", "carimbo", "texto_escala"],
+      "nota": "Campo em recorte de papel; Linha do Equador se desenha, spotlight no meio-campo, carimbo"
+    },
+    {
+      "id": "b06_globo_dois_hemisferios",
+      "t0": 15.6, "t1": 19.0,
+      "base": "globo_terra", "linguagem": "globo", "forma": "circulo", "paleta": "noite",
+      "interacoes": ["globo_girando", "contorno_animado", "destaque_regiao", "tooltip"],
+      "nota": "Globo girando sobre a Linha do Equador; payoff visual dos dois hemisférios no mesmo campo"
+    },
+    {
+      "id": "b07_relevo_1990",
+      "t0": 19.0, "t1": 22.2,
+      "base": "amapa_relevo", "linguagem": "relevo", "forma": "faixa", "paleta": "ambar",
+      "interacoes": ["pan", "contorno_animado", "carimbo", "setas_fluxo"],
+      "nota": "Relevo em faixa âmbar; faixa de tempo/idade do estádio com setas de fluxo"
+    },
+    {
+      "id": "b08_coropleta_ufs",
+      "t0": 22.2, "t1": 25.4,
+      "base": "mapa_ufs_3d", "linguagem": "coropleta", "forma": "losango", "paleta": "carmim",
+      "interacoes": ["destaque_regiao", "coropleta", "slider", "tooltip", "transicao_mascara"],
+      "nota": "Coropleta em losango carmim; comparação por estados com slider e transição por máscara"
+    },
+    {
+      "id": "b09_brasil_bandeira",
+      "t0": 25.4, "t1": 28.4,
+      "base": "brasil_politico", "linguagem": "atlas_politico", "forma": "bandeira", "paleta": "verde",
+      "interacoes": ["pan", "destaque_regiao", "slider", "contorno_animado"],
+      "nota": "2ª e última volta do Brasil político, agora em bandeira verde e com slider — muda base+forma+paleta"
+    },
+    {
+      "id": "b10_cta_campo",
+      "t0": 28.4, "t1": 32.0,
+      "base": "campo_linha", "linguagem": "campo_desenhado", "forma": "portal", "paleta": "noite",
+      "interacoes": ["botao_ab", "ripple", "slider", "contorno_animado", "transicao_mascara"],
+      "nota": "2ª e última volta do campo, agora em portal noturno; CTA NORTE ou SUL com botões que alternam e ripple"
+    }
+  ],
+  "ganchos": [
+    {"t": 0.0, "tipo": "pergunta", "texto": "Dá para jogar futebol nos dois hemisférios ao mesmo tempo?"},
+    {"t": 2.5, "tipo": "anomalia_visual", "texto": "Existe um lugar no Brasil onde isso acontece — e ele aparece em escudo ciano"},
+    {"t": 5.0, "tipo": "comparacao", "texto": "Macapá em grade hexagonal: antes/depois no slider"},
+    {"t": 7.5, "tipo": "revelacao", "texto": "É o Estádio Zerão, visto de cima em imagem de satélite"},
+    {"t": 10.0, "tipo": "pattern_interrupt", "texto": "A linha que corta o gramado não é pintura: é a Linha do Equador"},
+    {"t": 12.5, "tipo": "anomalia_visual", "texto": "Repare: a linha atravessa exatamente o centro do campo"},
+    {"t": 14.9, "tipo": "contraste", "texto": "Metade do campo no Hemisfério Norte, a outra metade no Hemisfério Sul"},
+    {"t": 17.6, "tipo": "payoff", "texto": "No mesmo jogo, os dois hemisférios: a promessa é paga no globo"},
+    {"t": 19.0, "tipo": "numero", "texto": "Inaugurado em 1990"},
+    {"t": 21.5, "tipo": "revelacao", "texto": "O apelido ZERÃO veio da linha que passa no meio: zero grau de latitude"},
+    {"t": 23.5, "tipo": "contraste", "texto": "A linha não é decoração: ela divide o campo entre dois hemisférios"},
+    {"t": 25.0, "tipo": "virada", "texto": "Dois hemisférios, um só estádio — e agora a escolha é sua"},
+    {"t": 27.0, "tipo": "callback", "texto": "Voltamos ao gramado: escolha seu lado antes do apito final"},
+    {"t": 28.4, "tipo": "cta", "texto": "Em qual hemisfério você faria seu gol: NORTE ou SUL? Comenta aqui embaixo."}
+  ]
+}

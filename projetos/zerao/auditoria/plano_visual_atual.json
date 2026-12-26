@@ -1,0 +1,99 @@
+{
+  "titulo": "Zerão — Short entregue em 26/12/2026 (linha do tempo REAL, reconstruída de ferramentas/render.py)",
+  "duracao": 32.202,
+  "promessa": "É possível jogar futebol em dois hemisférios ao mesmo tempo?",
+  "payoff": {
+    "t": 19.5,
+    "texto": "No mesmo gramado, cada metade do campo cai em um hemisfério (HEMISFÉRIO NORTE / HEMISFÉRIO SUL)."
+  },
+  "meta": {
+    "fonte": "projetos/zerao/ferramentas/render.py — SEG, CUTS, SAT_CFG e sobreposições; tempos de fala em narracoes/palavras.json",
+    "aviso": "Plano de auditoria do vídeo JÁ ENTREGUE. Não é o plano aprovado de uma nova versão.",
+    "video": "projetos/zerao/entrega/zerao.mp4"
+  },
+  "beats": [
+    {
+      "id": "b01_gancho",
+      "t0": 0.0, "t1": 4.1,
+      "base": "C_BR", "linguagem": "mapa_politico", "forma": "sem_moldura", "paleta": "escuro",
+      "interacoes": ["zoom_punch", "texto_escala", "pan"],
+      "nota": "Brasil político com zoom lento; título 'JOGAR FUTEBOL EM DOIS HEMISFÉRIOS AO MESMO TEMPO?'"
+    },
+    {
+      "id": "b02_impossivel",
+      "t0": 4.1, "t1": 6.2,
+      "base": "C_BR", "linguagem": "mapa_politico", "forma": "sem_moldura", "paleta": "escuro",
+      "interacoes": ["zoom_punch", "texto_escala"],
+      "nota": "MESMO canvas C_BR; só muda a câmera e o texto 'PARECE IMPOSSÍVEL?' — emenda os 4,1 s anteriores"
+    },
+    {
+      "id": "b03_acontece_no_brasil",
+      "t0": 6.2, "t1": 8.7,
+      "base": "C_BR", "linguagem": "mapa_politico", "forma": "sem_moldura", "paleta": "escuro",
+      "interacoes": ["destaque_regiao", "radar", "tooltip", "zoom_punch"],
+      "nota": "MESMO canvas C_BR (3º beat seguido): texto 'ACONTECE NO BRASIL', Amapá destacado e alvo em Macapá"
+    },
+    {
+      "id": "b04_amapa_macapa",
+      "t0": 8.7, "t1": 10.9,
+      "base": "C_AP", "linguagem": "mapa_politico", "forma": "sem_moldura", "paleta": "escuro",
+      "interacoes": ["destaque_regiao", "radar", "tooltip", "pan"],
+      "nota": "Canvas C_AP (zoom do Amapá); pin MACAPÁ e tooltip 'AMAPÁ · NORTE DO BRASIL'"
+    },
+    {
+      "id": "b05_satelite_macapa",
+      "t0": 10.9, "t1": 12.6,
+      "base": "MAC", "linguagem": "satelite", "forma": "sem_moldura", "paleta": "frio",
+      "interacoes": ["contorno_animado", "tooltip", "pan"],
+      "nota": "Satélite EOX de Macapá (frio/escuro); Linha do Equador animada, pin ESTÁDIO ZERÃO e cartão de foto aérea"
+    },
+    {
+      "id": "b06_satelite_estadio",
+      "t0": 12.6, "t1": 16.4,
+      "base": "ZERAO", "linguagem": "satelite", "forma": "sem_moldura", "paleta": "frio",
+      "interacoes": ["contorno_animado", "radar", "zoom_punch", "pan"],
+      "nota": "Satélite Esri do estádio (mesmo tratamento frio do beat anterior); 'ESTÁDIO ZERÃO / IMAGEM DE SATÉLITE'"
+    },
+    {
+      "id": "b07_campo_equador",
+      "t0": 16.4, "t1": 21.9,
+      "base": "CAMPO", "linguagem": "campo_desenhado", "forma": "sem_moldura", "paleta": "padrao",
+      "interacoes": ["contorno_animado", "carimbo", "texto_escala", "pan"],
+      "nota": "Campo desenhado; Linha do Equador no meio do gramado, HEMISFÉRIO NORTE/SUL, carimbos METADE NORTE/METADE SUL e bola; 5,5 s contínuos"
+    },
+    {
+      "id": "b08_zerao_inauguracao",
+      "t0": 21.9, "t1": 25.0,
+      "base": "ZERAO", "linguagem": "satelite", "forma": "sem_moldura", "paleta": "frio",
+      "interacoes": ["contorno_animado", "radar", "carimbo", "cartao_foto"],
+      "nota": "Volta ao MESMO canvas ZERAO com o MESMO look frio e sem moldura; cartões de foto e 'INAUGURADO EM 1990'"
+    },
+    {
+      "id": "b09_satelite_macapa_apelido",
+      "t0": 25.0, "t1": 28.09,
+      "base": "MAC", "linguagem": "satelite", "forma": "sem_moldura", "paleta": "frio",
+      "interacoes": ["contorno_animado", "radar", "carimbo", "cartao_foto"],
+      "nota": "Volta ao MESMO canvas MAC com o MESMO look; cartão 'APELIDO: ZERÃO' e frase da localização"
+    },
+    {
+      "id": "b10_cta",
+      "t0": 28.09, "t1": 32.202,
+      "base": "CAMPO", "linguagem": "campo_desenhado", "forma": "sem_moldura", "paleta": "padrao",
+      "interacoes": ["contorno_animado", "texto_escala", "botao_ab", "ripple"],
+      "nota": "Volta ao MESMO campo com o MESMO look; pergunta 'EM QUAL HEMISFÉRIO VOCÊ FARIA SEU GOL?' e botões falsos NORTE/SUL"
+    }
+  ],
+  "ganchos": [
+    {"t": 0.0, "tipo": "pergunta", "texto": "JOGAR FUTEBOL EM DOIS HEMISFÉRIOS AO MESMO TEMPO?"},
+    {"t": 4.1, "tipo": "pattern_interrupt", "texto": "PARECE IMPOSSÍVEL? (punch de zoom + texto)"},
+    {"t": 6.2, "tipo": "revelacao", "texto": "ACONTECE NO BRASIL — Amapá destacado, alvo em Macapá"},
+    {"t": 8.7, "tipo": "anomalia_visual", "texto": "AMAPÁ · NORTE DO BRASIL — zoom para Macapá"},
+    {"t": 10.9, "tipo": "revelacao", "texto": "ESTÁDIO ZERÃO — imagem de satélite"},
+    {"t": 12.6, "tipo": "anomalia_visual", "texto": "A LINHA DO EQUADOR passa pelo meio do gramado"},
+    {"t": 16.4, "tipo": "contraste", "texto": "HEMISFÉRIO NORTE × HEMISFÉRIO SUL no mesmo campo"},
+    {"t": 19.5, "tipo": "payoff", "texto": "METADE NORTE / METADE SUL — a promessa é paga no gramado"},
+    {"t": 21.9, "tipo": "revelacao", "texto": "INAUGURADO EM 1990 — cartões de foto"},
+    {"t": 25.0, "tipo": "virada", "texto": "APELIDO: ZERÃO — o nome vem da localização"},
+    {"t": 28.1, "tipo": "cta", "texto": "EM QUAL HEMISFÉRIO VOCÊ FARIA SEU GOL? NORTE ou SUL — COMENTA AQUI EMBAIXO"}
+  ]
+}

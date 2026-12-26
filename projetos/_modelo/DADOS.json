@@ -1,0 +1,14 @@
+{
+  "projeto": "<slug>",
+  "atualizado_em": "AAAA-MM-DD",
+  "numeros": [],
+  "comparacoes": [],
+  "locais": [],
+  "afirmacoes_qualitativas": [],
+  "notas": [
+    "Nenhum número entra na fala ou na tela sem registro e fonte.",
+    "Cada dado deve ter definição, período, unidade, fonte, URL e conferido=true.",
+    "Coordenadas precisam explicar o que o ponto representa (cidade, localidade, memorial ou evento).",
+    "Estimativas, cenários hipotéticos e dados históricos devem ser identificados como tais."
+  ]
+}

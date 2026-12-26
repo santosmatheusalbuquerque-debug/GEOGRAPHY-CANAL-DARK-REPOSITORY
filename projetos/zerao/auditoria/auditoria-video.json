@@ -1,0 +1,112 @@
+{
+  "tipo": "video",
+  "titulo": "zerao.mp4",
+  "aprovado": false,
+  "duracao": 32.2,
+  "erros": [
+    {
+      "codigo": "V_MAPA_LONGO",
+      "gravidade": "ERRO",
+      "mensagem": "fundo contínuo por 11.00 s (0.00-11.00 s), sem corte/troca de mapa (limite 5.0 s).",
+      "inicio": 0.0,
+      "fim": 11.0,
+      "dica": "quebre com nova base, forma, paleta ou mapa antes de 5 s."
+    },
+    {
+      "codigo": "V_MAPA_LONGO",
+      "gravidade": "ERRO",
+      "mensagem": "fundo contínuo por 5.50 s (16.50-22.00 s), sem corte/troca de mapa (limite 5.0 s).",
+      "inicio": 16.5,
+      "fim": 22.0,
+      "dica": "quebre com nova base, forma, paleta ou mapa antes de 5 s."
+    },
+    {
+      "codigo": "V_FUNDO_REPETIDO",
+      "gravidade": "ERRO",
+      "mensagem": "mesmo fundo reaparece em 3 trechos (total 9.90 s): 12.7-16.5, 22.0-25.1, 25.1-28.1.",
+      "inicio": 12.7,
+      "fim": 28.1,
+      "dica": "troque o canvas/base ou mude forma+paleta+cor para o mesmo lugar não parecer o mesmo mapa."
+    },
+    {
+      "codigo": "V_FUNDO_REPETIDO",
+      "gravidade": "ERRO",
+      "mensagem": "mesmo fundo reaparece em 2 trechos (total 9.60 s): 16.5-22.0, 28.1-32.2.",
+      "inicio": 16.5,
+      "fim": 32.2,
+      "dica": "troque o canvas/base ou mude forma+paleta+cor para o mesmo lugar não parecer o mesmo mapa."
+    }
+  ],
+  "alertas": [
+    {
+      "codigo": "A_POUCOS_CORTES",
+      "gravidade": "ALERTA",
+      "mensagem": "6 trocas de fundo em 32.2 s (1.9 por 10 s; meta >= 2,0).",
+      "inicio": null,
+      "fim": null,
+      "dica": "conteúdo novo a cada 2-5 s; troque o fundo, não só o zoom."
+    }
+  ],
+  "infos": [],
+  "metricas": {
+    "duracao_s": 32.2,
+    "fps": 30.0,
+    "quadros": 966,
+    "resolucao": "1080x1920",
+    "amostras": 322,
+    "cortes": 6,
+    "cortes_por_10s": 1.86,
+    "trechos": 7,
+    "trecho_mais_longo_s": 11.0,
+    "grupos_de_fundo_repetido": 2,
+    "limiar_corte": 19.66,
+    "maior_trecho": {
+      "ini": 0.0,
+      "fim": 11.0
+    },
+    "trechos_detalhe": [
+      {
+        "ini": 0.0,
+        "fim": 11.0,
+        "dur": 11.0,
+        "grupo": 0
+      },
+      {
+        "ini": 11.0,
+        "fim": 12.7,
+        "dur": 1.7,
+        "grupo": 0
+      },
+      {
+        "ini": 12.7,
+        "fim": 16.5,
+        "dur": 3.8,
+        "grupo": 1
+      },
+      {
+        "ini": 16.5,
+        "fim": 22.0,
+        "dur": 5.5,
+        "grupo": 2
+      },
+      {
+        "ini": 22.0,
+        "fim": 25.1,
+        "dur": 3.1,
+        "grupo": 1
+      },
+      {
+        "ini": 25.1,
+        "fim": 28.1,
+        "dur": 3.0,
+        "grupo": 1
+      },
+      {
+        "ini": 28.1,
+        "fim": 32.2,
+        "dur": 4.1,
+        "grupo": 2
+      }
+    ]
+  }
+}

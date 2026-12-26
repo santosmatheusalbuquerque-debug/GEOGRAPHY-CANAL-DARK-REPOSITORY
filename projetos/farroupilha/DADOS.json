@@ -1,0 +1,241 @@
+{
+  "projeto": "farroupilha",
+  "atualizado_em": "2026-12-26",
+  "numeros": [
+    {
+      "id": "inicio_revolucao",
+      "valor": 1835,
+      "unidade": "ano",
+      "rotulo_no_video": "1835",
+      "fonte": "Câmara dos Deputados — Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/106921-camara-lembra-aniversario-da-revolucao-farroupilha/",
+      "ano": 1835,
+      "conferido": true,
+      "definicao": "Início convencional da Revolução Farroupilha; a matéria cita 20 de setembro de 1835 a 1845."
+    },
+    {
+      "id": "proclamacao_republica",
+      "valor": 1836,
+      "unidade": "ano",
+      "rotulo_no_video": "1836",
+      "fonte": "Câmara dos Deputados — documento histórico em sessão solene",
+      "url": "https://www.camara.leg.br/internet/plenario/notas/solene/2001/9/HV130901.PDF",
+      "ano": 1836,
+      "conferido": true,
+      "definicao": "Ano da proclamação da República Rio-Grandense; não confundir com a Batalha do Seival ou com a aclamação de Bento Gonçalves."
+    },
+    {
+      "id": "republica_juliana_inicio",
+      "valor": 1839,
+      "unidade": "ano",
+      "rotulo_no_video": "1839",
+      "fonte": "Prefeitura Municipal de Laguna — Plano Municipal de Assistência Social",
+      "url": "https://laguna.sc.gov.br/uploads/sites/142/2025/10/PMAS_2022_2025_Laguna_SC_1_.pdf",
+      "ano": 1839,
+      "conferido": true,
+      "definicao": "Ano da incursão farroupilha em Laguna e da República Juliana; o documento municipal registra invasão em 29 de julho de 1839."
+    },
+    {
+      "id": "republica_juliana_fim",
+      "valor": 1839,
+      "unidade": "ano",
+      "rotulo_no_video": "1839",
+      "fonte": "Prefeitura Municipal de Laguna — Plano Municipal de Assistência Social",
+      "url": "https://laguna.sc.gov.br/uploads/sites/142/2025/10/PMAS_2022_2025_Laguna_SC_1_.pdf",
+      "ano": 1839,
+      "conferido": true,
+      "definicao": "Ano em que a ocupação/republicanismo em Laguna terminou; o documento municipal registra retomada até 15 de novembro do mesmo ano."
+    },
+    {
+      "id": "fim_revolucao",
+      "valor": 1845,
+      "unidade": "ano",
+      "rotulo_no_video": "1845",
+      "fonte": "Câmara dos Deputados — Rádio Câmara",
+      "url": "https://www.camara.leg.br/radio/programas/384478-em-1835-houve-a-proclamacao-da-republica-rio-grandense",
+      "ano": 1845,
+      "conferido": true,
+      "definicao": "Ano de encerramento da Revolução Farroupilha; a Rádio Câmara registra 20/09/1835 a 01/03/1845."
+    },
+    {
+      "id": "preco_final_charque_gaucho",
+      "valor": 25,
+      "unidade": "%",
+      "rotulo_no_video": "+25% no preço final",
+      "fonte": "Márcia Eckert Miranda — artigo acadêmico, nota baseada em discurso de José Maria Rodrigues na Assembleia Provincial (29/04/1835)",
+      "url": "https://www.hehe.org.br/index.php/rabphe/article/download/415/334/1724",
+      "ano": 1835,
+      "conferido": true,
+      "definicao": "Segundo a citação do discurso na nota 6, p. 269, do artigo acadêmico (a ata original ainda não foi consultada diretamente), dízimo, quinto e outros direitos elevavam em cerca de 25% o preço final do produto rio-grandense. Não apresentar como uma alíquota única de imposto."
+    },
+    {
+      "id": "tributacao_charque_oriental",
+      "valor": 4,
+      "unidade": "%",
+      "rotulo_no_video": "4% de tributação",
+      "fonte": "Márcia Eckert Miranda — artigo acadêmico, nota baseada em discurso de José Maria Rodrigues na Assembleia Provincial (29/04/1835)",
+      "url": "https://www.hehe.org.br/index.php/rabphe/article/download/415/334/1724",
+      "ano": 1835,
+      "conferido": true,
+      "definicao": "Segundo a citação do discurso na nota 6, p. 269, do artigo acadêmico (a ata original ainda não foi consultada diretamente), o produto oriental era tributado em 4%. Não tratar como base perfeitamente equivalente ao acréscimo de 25% no preço final gaúcho."
+    },
+    {
+      "id": "seival_localidade_lat",
+      "valor": -31.45370535272356,
+      "unidade": "graus decimais",
+      "rotulo_no_video": "localidade de Seival",
+      "fonte": "IPHAE / Governo do Estado do Rio Grande do Sul — Inventário de Bens Culturais de Candiota, ficha da Igreja Santa Rosa de Lima",
+      "url": "https://admin.iphae.rs.gov.br/upload/arquivos/202607/10172607-inventario-bens-culturais-edificados-candiota-dez-2025-versao-final.pdf",
+      "ano": 2025,
+      "conferido": true,
+      "definicao": "Coordenada de um bem patrimonial na localidade de Seival; serve como referência para a localidade, não como ponto exato comprovado da Batalha do Seival."
+    },
+    {
+      "id": "seival_localidade_lon",
+      "valor": -53.746057311156,
+      "unidade": "graus decimais",
+      "rotulo_no_video": "localidade de Seival",
+      "fonte": "IPHAE / Governo do Estado do Rio Grande do Sul — Inventário de Bens Culturais de Candiota, ficha da Igreja Santa Rosa de Lima",
+      "url": "https://admin.iphae.rs.gov.br/upload/arquivos/202607/10172607-inventario-bens-culturais-edificados-candiota-dez-2025-versao-final.pdf",
+      "ano": 2025,
+      "conferido": true,
+      "definicao": "Longitude de um bem patrimonial na localidade de Seival; marcador regional, não coordenada exata da batalha."
+    },
+    {
+      "id": "obelisco_ponche_verde_lat",
+      "valor": -31.2478756,
+      "unidade": "graus decimais",
+      "rotulo_no_video": "Obelisco da Paz — região de Ponche Verde",
+      "fonte": "Google Maps pin do Obelisco da Paz; localização do marco corroborada por Portal Mais Dom Pedrito, Unesul e APATUR",
+      "url": "https://www.google.com/maps/place/Obelisco+da+Paz/@-31.2478756,-54.8769776,898m/data=!3m2!1e3!4b1!4m5!3m4!1s0x9507072b14b1a5ed:0x6c3d37bbe6c9e817!8m2!3d-31.2478756!4d-54.8747889",
+      "fontes_secundarias": [
+        "https://www.maisdompedrito.com.br/parque-farroupilha-passa-a-ter-o-nome-de-nelso-oliva-tradicionalista-e-pesquisador/",
+        "https://apaturrs.org/associados/obelisco-da-paz/",
+        "https://www.unesul.com.br/site/default.asp?SecaoID=747706&SubsecaoID=616353&TroncoID=945181"
+      ],
+      "ano": 2026,
+      "conferido": true,
+      "definicao": "Coordenada do memorial/obelisco, não do campo exato onde ocorreram as negociações ou assinaturas."
+    },
+    {
+      "id": "obelisco_ponche_verde_lon",
+      "valor": -54.8747889,
+      "unidade": "graus decimais",
+      "rotulo_no_video": "Obelisco da Paz — região de Ponche Verde",
+      "fonte": "Google Maps pin do Obelisco da Paz; localização do marco corroborada por Portal Mais Dom Pedrito, Unesul e APATUR",
+      "url": "https://www.google.com/maps/place/Obelisco+da+Paz/@-31.2478756,-54.8769776,898m/data=!3m2!1e3!4b1!4m5!3m4!1s0x9507072b14b1a5ed:0x6c3d37bbe6c9e817!8m2!3d-31.2478756!4d-54.8747889",
+      "fontes_secundarias": [
+        "https://www.maisdompedrito.com.br/parque-farroupilha-passa-a-ter-o-nome-de-nelso-oliva-tradicionalista-e-pesquisador/",
+        "https://apaturrs.org/associados/obelisco-da-paz/",
+        "https://www.unesul.com.br/site/default.asp?SecaoID=747706&SubsecaoID=616353&TroncoID=945181"
+      ],
+      "ano": 2026,
+      "conferido": true,
+      "definicao": "Longitude do memorial/obelisco; não confundir com coordenada do campo histórico exato."
+    },
+    {
+      "id": "duracao_aproximada_revolucao",
+      "valor": 9.45,
+      "unidade": "anos aproximados",
+      "rotulo_no_video": "quase 10 anos",
+      "fonte": "Câmara dos Deputados — Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/106921-camara-lembra-aniversario-da-revolucao-farroupilha/",
+      "ano": 1835,
+      "conferido": true,
+      "definicao": "Duração aproximada entre 20/09/1835 e 01/03/1845; arredondamento narrativo, não duração exata em anos decimais."
+    },
+    {
+      "id": "duracao_republica_juliana",
+      "valor": 109,
+      "unidade": "dias corridos",
+      "rotulo_no_video": "quase quatro meses",
+      "fonte": "Prefeitura Municipal de Laguna — Plano Municipal de Assistência Social",
+      "url": "https://laguna.sc.gov.br/uploads/sites/142/2025/10/PMAS_2022_2025_Laguna_SC_1_.pdf",
+      "ano": 1839,
+      "conferido": true,
+      "definicao": "Diferença de dias entre 29/07/1839 (incursão) e 15/11/1839 (retomada); cálculo de calendário, sem contagem inclusiva dos dois extremos."
+    }
+  ],
+  "comparacoes": [],
+  "locais": [
+    {
+      "id": "seival",
+      "nome": "Localidade de Seival, Candiota/RS",
+      "latitude": -31.45370535272356,
+      "longitude": -53.746057311156,
+      "representa": "localidade / bem patrimonial de referência",
+      "nao_representa": "coordenada exata da Batalha do Seival",
+      "fonte": "IPHAE",
+      "url": "https://admin.iphae.rs.gov.br/upload/arquivos/202607/10172607-inventario-bens-culturais-edificados-candiota-dez-2025-versao-final.pdf",
+      "conferido": true
+    },
+    {
+      "id": "ponche_verde_obelisco",
+      "nome": "Obelisco da Paz, região de Ponche Verde, Dom Pedrito/RS",
+      "latitude": -31.2478756,
+      "longitude": -54.8747889,
+      "representa": "memorial/obelisco na região de Ponche Verde",
+      "nao_representa": "campo exato das negociações ou assinatura",
+      "fonte": "Google Maps pin do Obelisco; localização regional corroborada por Portal Mais Dom Pedrito, Unesul e APATUR",
+      "url": "https://www.google.com/maps/place/Obelisco+da+Paz/@-31.2478756,-54.8769776,898m/data=!3m2!1e3!4b1!4m5!3m4!1s0x9507072b14b1a5ed:0x6c3d37bbe6c9e817!8m2!3d-31.2478756!4d-54.8747889",
+      "fontes_secundarias": [
+        "https://www.maisdompedrito.com.br/parque-farroupilha-passa-a-ter-o-nome-de-nelso-oliva-tradicionalista-e-pesquisador/",
+        "https://apaturrs.org/associados/obelisco-da-paz/",
+        "https://www.unesul.com.br/site/default.asp?SecaoID=747706&SubsecaoID=616353&TroncoID=945181"
+      ],
+      "conferido": true
+    }
+  ],
+  "afirmacoes_qualitativas": [
+    {
+      "id": "nao_todos_separatistas",
+      "afirmacao": "O movimento farroupilha não era unanimemente separatista; a historiografia registra divergências entre os rebeldes e mudanças de posição ao longo do conflito.",
+      "fonte": "Memorial do Rio Grande do Sul — A Paz dos Caramurus",
+      "url": "https://memorial.rs.gov.br/wp-content/uploads/tainacan-items/88/689/CAD018_-A-Paz-dos-Caramurus.pdf",
+      "conferido": true
+    },
+    {
+      "id": "proclamacao_11_setembro",
+      "afirmacao": "A República Rio-Grandense foi proclamada em 11/09/1836 por Antônio de Souza Netto, após a vitória farroupilha no Seival.",
+      "fonte": "Márcia Eckert Miranda — República Rio-Grandense: administração e sistema tributários em tempo de guerra (1836–1845)",
+      "url": "https://www.hehe.org.br/index.php/rabphe/article/download/415/334/1724",
+      "conferido": true
+    },
+    {
+      "id": "bento_escolhido_jardim_interino",
+      "afirmacao": "Bento Gonçalves foi escolhido para a presidência em 1836, mas estava preso; José Gomes de Vasconcelos Jardim assumiu provisoriamente.",
+      "fonte": "Revista Didática Sistêmica, Universidade Federal do Rio Grande — artigo sobre Domingos José de Almeida e a instrução pública na República Rio-Grandense",
+      "url": "https://periodicos.furg.br/redsis/article/download/1172/467/2647",
+      "conferido": true
+    },
+    {
+      "id": "laguna_periodo",
+      "afirmacao": "A incursão farroupilha em Laguna ocorreu em 29/07/1839 e a retomada foi registrada em 15/11/1839.",
+      "fonte": "Prefeitura Municipal de Laguna — Plano Municipal de Assistência Social",
+      "url": "https://laguna.sc.gov.br/uploads/sites/142/2025/10/PMAS_2022_2025_Laguna_SC_1_.pdf",
+      "conferido": true
+    },
+    {
+      "id": "tratado_anistia",
+      "afirmacao": "A pacificação combinou o decreto imperial de anistia de 18/12/1844 com a libertação dos prisioneiros prevista no Art. 3º do Convênio; o Art. 7º garantiu liberdade aos escravizados que haviam servido nas fileiras republicanas.",
+      "fonte": "Memorial do Rio Grande do Sul — A Paz dos Caramurus",
+      "url": "https://memorial.rs.gov.br/wp-content/uploads/tainacan-items/88/689/CAD018_-A-Paz-dos-Caramurus.pdf",
+      "conferido": true
+    },
+    {
+      "id": "ponche_verde_data",
+      "afirmacao": "O Convênio de Ponche Verde foi acordado em 28/02/1845; a proclamação de Caxias anunciando o fim da guerra ocorreu em 01/03/1845.",
+      "fonte": "Memorial do Rio Grande do Sul — A Paz dos Caramurus",
+      "url": "https://memorial.rs.gov.br/wp-content/uploads/tainacan-items/88/689/CAD018_-A-Paz-dos-Caramurus.pdf",
+      "conferido": true
+    }
+  ],
+  "notas": [
+    "O valor de 25% descreve o acréscimo estimado ao preço final do charque gaúcho segundo fala parlamentar citada em artigo acadêmico; 4% é a tributação citada para o produto oriental. Não apresentar como duas alíquotas equivalentes.",
+    "Não dizer que o tratado de 1845 criou a taxa de 25%; a comparação tributária pertence ao contexto de 1835 e deve ser narrada separadamente da paz.",
+    "A localização do Seival no render é a localidade de referência, não o ponto exato da batalha.",
+    "O ponto de Ponche Verde no render representa o Obelisco da Paz. O campo exato das tratativas deve ser mapeado apenas com coordenada oficial confirmada.",
+    "A vitória no Seival, a proclamação da República em 11/09/1836 e a eleição de Bento Gonçalves como presidente são eventos relacionados, mas distintos. Não os fundir numa única cena/data.",
+    "A v1 já publicada permanece inalterada. Este conjunto de dados serve a uma revisão futura e não autoriza reupload."
+  ]
+}

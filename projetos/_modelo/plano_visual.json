@@ -1,0 +1,37 @@
+{
+  "titulo": "MODELO — plano visual de 14 s (troque pelos beats reais do seu vídeo)",
+  "duracao": 14.0,
+  "promessa": "Se cada estado fosse um país, qual seria a maior potência?",
+  "payoff": {
+    "t": 10.4,
+    "texto": "A comparação mostra o estado que lidera e por quê."
+  },
+  "meta": {
+    "aviso": "PLANO-MODELO do starter. Substitua beats, bases, ganchos e tempos pelos do vídeo real. O render só começa se o Mapa Vivo aprovar."
+  },
+  "beats": [
+    {"id": "b1_pergunta", "t0": 0.0, "t1": 2.8, "base": "mapa_ufs", "linguagem": "atlas_politico",
+     "forma": "hexagono", "paleta": "noite", "interacoes": ["contorno_animado", "destaque_regiao", "mascara_forma"],
+     "nota": "Pergunta no frame 0; Brasil em hexágono noturno."},
+    {"id": "b2_destaque", "t0": 2.8, "t1": 5.6, "base": "mapa_ufs_destaque", "linguagem": "coropleta",
+     "forma": "escudo", "paleta": "ambar", "interacoes": ["coropleta", "slider", "tooltip", "destaque_regiao"],
+     "nota": "Um estado em destaque, com slider de comparação."},
+    {"id": "b3_fluxo", "t0": 5.6, "t1": 8.4, "base": "mapa_ufs_relevo", "linguagem": "relevo",
+     "forma": "faixa", "paleta": "ciano", "interacoes": ["pan", "contorno_animado", "setas_fluxo"],
+     "nota": "Relevo/faixa em ciano com fluxo em movimento."},
+    {"id": "b4_payoff", "t0": 8.4, "t1": 11.2, "base": "mapa_ufs", "linguagem": "atlas_politico",
+     "forma": "bandeira", "paleta": "verde", "interacoes": ["slider", "comparacao", "destaque_regiao", "transicao_mascara"],
+     "nota": "Volta ao atlas em outra forma/paleta; paga a promessa."},
+    {"id": "b5_cta", "t0": 11.2, "t1": 14.0, "base": "mapa_ufs_hex", "linguagem": "grade_hex",
+     "forma": "portal", "paleta": "noite", "interacoes": ["botao_ab", "ripple", "slider", "destaque_regiao"],
+     "nota": "CTA com escolha A/B (Norte/Sul, A/B) e feedback visual."}
+  ],
+  "ganchos": [
+    {"t": 0.0, "tipo": "pergunta", "texto": "Se cada estado fosse um país, qual seria a maior potência?"},
+    {"t": 2.8, "tipo": "anomalia_visual", "texto": "Um estado aparece em destaque e muda a pergunta"},
+    {"t": 5.6, "tipo": "comparacao", "texto": "Compare os dois lados no slider"},
+    {"t": 8.4, "tipo": "numero", "texto": "O número que decide a comparação"},
+    {"t": 10.4, "tipo": "payoff", "texto": "O estado que lidera — a promessa é paga"},
+    {"t": 11.6, "tipo": "cta", "texto": "Qual estado você escolhe? Comenta aqui embaixo."}
+  ]
+}
